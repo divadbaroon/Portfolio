@@ -1,0 +1,36 @@
+{
+  "id": "08-linear",
+  "title": "Linear · Product system",
+  "url": "https://linear.app/",
+  "tags": [
+    "product-demo",
+    "depth",
+    "holds"
+  ],
+  "borrow": "Keep the surrounding interface quiet so one working example carries the claim.",
+  "observedAt": "2026-12-07T06:13:51.062Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Linear – The system for product development",
+    "url": "https://linear.app/",
+    "headings": [
+      "The product development system for teams and agentsThe product developmentsystem for teams and agentsThe product development system for teams and agents",
+      "A new species of product tool. Purpose-built for modern teams with AI workflows at its core, Linear sets a new standard for planning and building products.",
+      "Intakeand integrations",
+      "Planningand monitoring",
+      "AI andautomations",
+      "Build, review,and ship",
+      "Changelog",
+      "Built for the future. Available today."
+    ],
+    "text": "Skip to content →\nProduct\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up\nThe product development\nsystem for teams and agents\nThe product development system for teams and agents\n\nPurpose-built for planning and building products. Designed for the AI era.\n\nNew\nDocuments →\nLinear\nPulse\nInbox\nMy issues\nReviews\nWorkspace\nInitiatives\nProjects\nMore\nFavorites\nFaster app launch\nAgent tasks\nAgent Insights\nUI Refresh\nDRV-8852\nFaster app launch\n1 / 84\nFaster app launch\n\nRender UI before vehicle_state sync when minimum required state is present, instead of blocking on full refresh during iOS startup.\n\nActivity\nLinear created the issue via Slack on behalf of Karri\n·\n2min ago\nTriage Intelligence added the labels Performance and iOS\n·\n2min ago\nkarri\n·\n4 min ago\nRight now we show a spinner forever, which makes it look like the car disappeared...\njori\n·\njust now\n@Linear can you take a stab at this?\nLinear\nconnected by Jori\n·\n2 min ago\nChanged 2 files\nDraft PR awaiting your review\n·\n2 min ago\nLinear moved from Todo to In Progress\n·\njust now\nReviews\nRevert\nProperties\nIn Progress\nMedium\nKarri\nLinear\nCycle 144\nLabels\nPerformance\niOS\nReleases\nLinear App\n1.6881...\n⋅\nJun 25\n\nPOWERING THE COMPANIES B",
+    "height": 9649,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/08-linear.jpg",
+    "detail": "captures/08-linear-detail.jpg",
+    "clip": "clips/08-linear.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

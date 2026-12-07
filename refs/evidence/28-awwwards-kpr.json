@@ -1,0 +1,40 @@
+{
+  "id": "28-awwwards-kpr",
+  "title": "Awwwards · KPR",
+  "url": "https://www.awwwards.com/sites/kpr",
+  "tags": [
+    "camera",
+    "depth",
+    "award-case"
+  ],
+  "borrow": "Study a full-site transition system rather than collecting isolated effects.",
+  "observedAt": "2026-12-07T06:15:38.167Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "KPR - Awwwards SOTD",
+    "url": "https://www.awwwards.com/sites/kpr",
+    "headings": [
+      "Site of the Day - Dec 26, 2022",
+      "KPR",
+      "Elements",
+      "Color Palette",
+      "Technologies & Tools",
+      "Description",
+      "Inside look",
+      "SOTD / SCORE\n                    → 7.98/ 10",
+      "Votes",
+      "DEV AWARD                    → 7.61/ 10",
+      "Votes",
+      "Collections"
+    ],
+    "text": "The Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nThe Creative Pass  Watch all courses for just $12/month\nExplore\nDirectory\nAcademy\nNew\nJobs\nMarket\nLog in\nSign Up\nBe Pro\nSubmit Website\nKPR\nby\nResn PRO\nSOTD\n7.98\n/10\nSite of the Day - Dec 26, 2022\nKPR\nResn PRO\nElements\nSee the highlights\nof this website.\nvideo\nAbout\nfrom\nAbout Us\nvideo\nClick and Hold\nfrom\nInteraction\nvideo\nScroll\nfrom\nScroll\nvideo\nLoader\nfrom\nLoading\nColor Palette\n\nThis website uses a color\npalette of 1 colors\n\nHEX #6D64A3\nAa\nTechnologies & Tools\nArt & Illustration\nWeb & Interactive\nExperimental\nAnimation\nColorful\nScrolling\nIllustration\nStorytelling\nInteraction Design\nDescription\nEnter New Eden, an immersive world br",
+    "height": 11465,
+    "canvas": 0,
+    "videos": 5,
+    "screenshot": "captures/28-awwwards-kpr.jpg",
+    "detail": "captures/28-awwwards-kpr-detail.jpg",
+    "clip": "clips/28-awwwards-kpr.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

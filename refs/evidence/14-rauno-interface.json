@@ -1,0 +1,39 @@
+{
+  "id": "14-rauno-interface",
+  "title": "Rauno Freiberg · Interfaces",
+  "url": "https://rauno.me/interfaces",
+  "tags": [
+    "interaction",
+    "annotation",
+    "minimal"
+  ],
+  "borrow": "Use small interactive examples to make design principles inspectable.",
+  "observedAt": "2026-12-07T06:14:22.651Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Web Interface Guidelines",
+    "url": "https://interfaces.rauno.me/",
+    "headings": [
+      "Web Interface Guidelines",
+      "Introduction",
+      "Web Interface Guidelines",
+      "Interactivity",
+      "Typography",
+      "Motion",
+      "Touch",
+      "Optimizations",
+      "Accessibility",
+      "Design",
+      "Footnotes"
+    ],
+    "text": "Web\nInterface\nGuidelines\nIntroduction\n\nThis document outlines a non-exhaustive list of details that make a good (web) interface. It is a living document, periodically updated based on learnings. Some of these may be subjective, but most apply to all websites.\n\nThe WAI-ARIA spec is deliberately not duplicated in this document. However, some accessibility guidelines may be pointed out. Contributions are welcome. Edit this file and submit a pull request.\n\nInteractivity\nClicking the input label should focus the input field\nInputs should be wrapped with a <form> to submit by pressing Enter\nInputs should have an appropriate type like password, email, etc\nInputs should disable spellcheck and autocomplete attributes most of the time\nInputs should leverage HTML form validation by using the required attribute when appropriate\nInput prefix and suffix decorations, such as icons, should be absolutely positioned on top of the text input with padding, not next to it, and trigger focus on the input\nToggles should immediately take effect, not require confirmation\nButtons should be disabled after submission to avoid duplicate network requests\nInteractive elements should disable user-select for inner",
+    "height": 3938,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/14-rauno-interface.jpg",
+    "detail": "captures/14-rauno-interface-detail.jpg",
+    "clip": "clips/14-rauno-interface.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "04-apple-macbook",
+  "title": "Apple · MacBook Pro",
+  "url": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/",
+  "tags": [
+    "product-demo",
+    "depth",
+    "holds"
+  ],
+  "borrow": "Pair precise component close-ups with short, literal captions.",
+  "travel": 3600,
+  "wait": 2500,
+  "observedAt": "2026-12-07T06:21:06.318Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "MacBook Pro with Liquid Retina XDR Display - Apple",
+    "url": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/",
+    "headings": [
+      "Shop",
+      "Quick Links",
+      "Shop Special Stores",
+      "Explore Mac",
+      "Shop Mac",
+      "More from Mac",
+      "Explore iPad",
+      "Shop iPad",
+      "More from iPad",
+      "Explore iPhone",
+      "Shop iPhone",
+      "More from iPhone",
+      "Explore Watch",
+      "Shop Watch",
+      "More from Watch",
+      "Explore Vision"
+    ],
+    "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntertainment\nAccessories\nSupport\n0\n+\nMacBook Pro\nOverview\nTech Specs\nCompare\nSwitch from PC to Mac\nBuy\nMacBook Pro\n\nLease a new Mac with low monthly payments for 24 or 36 months and upgrade at the end of your term with Apple Upgrade.§ Learn more\n\nMacBook Pro\nwith Liquid Retina XDR Display\n\nBoost mode.\n\n14‑inch model now with M6.\n\nFrom $1999 or $166.58/mo. for 12 mo.*\nLease from $38.99/mo. for 36 mo. with Apple Upgrade◊\nBuy\nGet to know MacBook Pro.\nWatch the film\nThere’s never been a better time to upgrade.\nSelect your current MacBook Pro:\n13-inch with M1 or M2\n13-inch Intel-based\n14- or 16-inch with M1 Pro or M1 Max\n15- or 16-inch Intel-based\nAdditional Help\n\nHere’s what you get with the new 14‑inch MacBook Pro with M6:\n\nUp to 13x faster for on-device AI with Neural Accelerators in the GPU.6\n\nApple Intelligence and Siri AI. More personal. More powerful.7\n\nMore detailed graphics and gaming with hardware-accelerated ray tracing.\n\nUp to\n4 more hours\nof battery life.\n(Up to 24 hours total.)4\n\nLiquid Retina XDR display with 1600 nits peak HDR brightness.\n\nCompare MacBook Pro models\n\nM6. M5 Pro. M5 Max.\n\nPerformance\n\nM6. M5 Pro. M5 M",
+    "height": 34636,
+    "canvas": 0,
+    "videos": 10,
+    "screenshot": "captures/04-apple-macbook.jpg",
+    "detail": "captures/04-apple-macbook-detail.jpg",
+    "clip": "clips/04-apple-macbook.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

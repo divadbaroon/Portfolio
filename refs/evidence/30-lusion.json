@@ -1,0 +1,32 @@
+{
+  "id": "30-lusion",
+  "title": "Lusion · Studio",
+  "url": "https://lusion.co/",
+  "tags": [
+    "depth",
+    "camera",
+    "interaction"
+  ],
+  "borrow": "Keep one spatial world continuous across sections; reduce the visual spectacle for this story.",
+  "wait": 10000,
+  "travel": 2100,
+  "observedAt": "2026-12-07T06:17:45.028Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Lusion - Award Winning 3D and Interactive Web Studio",
+    "url": "https://lusion.co/",
+    "headings": [
+      "We create 3D visual storytellingand interactive web experiencesthat help brands stand out",
+      "We combine design, motion, 3D, and development to create digital experiences that feel visually striking and technically seamless. From campaign launches to immersive brand worlds, we build work that captures attention and invites interaction."
+    ],
+    "text": "BACK\n\nLET'S TALK\nMENU\nCLOSE\nHOME\nHOME\nABOUT US\nABOUT US\nPROJECTS\nPROJECTS\nCONTACT\nCONTACT\nSubscribe to\nour newsletter\nLABS\nLABS\nWe create 3D visual storytelling\nand interactive web experiences\nthat help brands stand out\nSCROLL TO EXPLORE\nBold Ideas, Brought to Life\nWe combine design, motion, 3D, and development to create digital experiences that feel visually striking and technically seamless. From campaign launches to immersive brand worlds, we build work that captures attention and invites interaction.\nOUR APPROACH\nPP\nLL\nAA\nYY\nRR\nEE\nEE\nLL\nFeatured Work\nA SELECTION OF IMMERSIVE DIGITAL EXPERIENCES\nCREATED FOR AMBITIOUS BRANDS AND FORWARD\nTHINKING TEAMS.\nCONCEPT • WEB • DESIGN • DEVELOPMENT • 3D • ANIMATION\nO\nO\nO\nO\nr\nr\nr\nr\ny\ny\ny\ny\nz\nz\nz\nz\no\no\no\no\nA\nA\nA\nA\nI\nI\nI\nI\nCONCEPT • WEB • DESIGN • DEVELOPMENT • 3D • ANIMATION\nA\nA\nA\nA\nt\nt\nt\nt\nl\nl\nl\nl\na\na\na\na\ns\ns\ns\ns\nM\nM\nM\nM\no\no\no\no\nt\nt\nt\nt\ni\ni\ni\ni\no\no\no\no\nn\nn\nn\nn\nWEB • DESIGN • DEVELOPMENT • 3D\nD\nD\nD\nD\ne\ne\ne\ne\nv\nv\nv\nv\ni\ni\ni\ni\nn\nn\nn\nn\nA\nA\nA\nA\nI\nI\nI\nI\nWEB • DESIGN • DEVELOPMENT • 3D • ANIMATION\nO\nO\nO\nO\nf\nf\nf\nf\nT\nT\nT\nT\nh\nh\nh\nh\ne\ne\ne\ne\nO\nO\nO\nO\na\na\na\na\nk\nk\nk\nk\nCONCEPT • WEB • DESIGN • DEVELOPMENT • 3D • ANIMATION\nE\nE\nE\nE\nv\nv\nv\nv\ne\ne\ne\ne\nr\nr\nr\nr\ns\ns",
+    "height": 800,
+    "canvas": 3,
+    "videos": 0,
+    "screenshot": "captures/30-lusion.jpg",
+    "detail": "captures/30-lusion-detail.jpg",
+    "clip": "clips/30-lusion.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

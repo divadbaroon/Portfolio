@@ -1,0 +1,46 @@
+{
+  "id": "01-apple-iphone",
+  "title": "Apple · iPhone Pro",
+  "url": "https://www.apple.com/iphone-18-pro/",
+  "tags": [
+    "camera",
+    "product-demo",
+    "holds"
+  ],
+  "borrow": "Keep one object on stage while the camera changes its scale; let labels wait until it settles.",
+  "travel": 2400,
+  "wait": 7000,
+  "observedAt": "2026-12-07T06:17:11.623Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "iPhone 18 Pro and iPhone 18 Pro Max - Apple",
+    "url": "https://www.apple.com/iphone-18-pro/",
+    "headings": [
+      "Shop",
+      "Quick Links",
+      "Shop Special Stores",
+      "Explore Mac",
+      "Shop Mac",
+      "More from Mac",
+      "Explore iPad",
+      "Shop iPad",
+      "More from iPad",
+      "Explore iPhone",
+      "Shop iPhone",
+      "More from iPhone",
+      "Explore Watch",
+      "Shop Watch",
+      "More from Watch",
+      "Explore Vision"
+    ],
+    "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntertainment\nAccessories\nSupport\n0\n+\niPhone 18 Pro\nExplore\nBuy\n\niPhone Duo\nNew\n\niPhone 18 Pro\nCurrently viewing\n\niPhone Air\n\niPhone 17\n\niPhone 17e\n\niPhone 16\n\nCompare\n\nAccessories\n\nShop iPhone\n\niOS 27\n\niPhone 18 Pro\n\nFrom $1199\nor $49.95/mo. for 24 mo.*\nFootnote * symbol\n\nBuy\nOverview\nHighlights\nDesign\nCameras\nPerformance\nShared Features\nAccessories\nTech Specs\nSwitch from Android\n \n\nLease a new iPhone with low monthly payments for 12 or 24 months and upgrade at the end of your term with Apple Upgrade.◊ Learn more\n\niPhone 18 Pro\n\nPro further.\n\nFrom $1199 or $49.95/mo. for 24 mo.*\nLease from $34.99/mo. for 24 mo. with Apple Upgrade◊\nBuy\nGet the highlights.\nWatch the film\nCamera\nBattery\nColors\nA20 Pro chip\nSiri AI\n\n48MP Fusion Main camera with\nvariable aperture. Improved low-light photos\nand video. Impressive depth of field.\n\nThe longest battery life\nin an iPhone.1 Up to 45 hours video playback on iPhone 18 Pro Max.2\n\nThe ultimate upgrade\n\nMost wanted.\n\niPhone 18 Pro is purpose-built for unprecedented performance. Get up to 6 more hours of video playback on iPhone 18 Pro Max compared with iPhone 17 Pro Max.4 Faster wired charging.",
+    "height": 34010,
+    "canvas": 0,
+    "videos": 14,
+    "screenshot": "captures/01-apple-iphone.jpg",
+    "detail": "captures/01-apple-iphone-detail.jpg",
+    "clip": "clips/01-apple-iphone.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

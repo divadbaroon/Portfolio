@@ -1,0 +1,46 @@
+{
+  "id": "02-apple-airpods",
+  "title": "Apple · AirPods Pro",
+  "url": "https://www.apple.com/airpods-pro/",
+  "tags": [
+    "camera",
+    "product-demo",
+    "holds"
+  ],
+  "borrow": "Use large isolated objects and generous holds between capability demonstrations.",
+  "travel": 2400,
+  "wait": 7000,
+  "observedAt": "2026-12-07T06:17:11.482Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "AirPods Pro 3 - Apple",
+    "url": "https://www.apple.com/airpods-pro/",
+    "headings": [
+      "Shop",
+      "Quick Links",
+      "Shop Special Stores",
+      "Explore Mac",
+      "Shop Mac",
+      "More from Mac",
+      "Explore iPad",
+      "Shop iPad",
+      "More from iPad",
+      "Explore iPhone",
+      "Shop iPhone",
+      "More from iPhone",
+      "Explore Watch",
+      "Shop Watch",
+      "More from Watch",
+      "Explore Vision"
+    ],
+    "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntertainment\nAccessories\nSupport\n0\n+\nAirPods Pro 3\nOverview\nHearing Health\nTech Specs\nCompare\nBuy\nAirPods Pro 3\nAirPods Pro 3\nThe world’s best in‑ear\nActive Noise Cancellation.\n\nUp to 2x more than AirPods Pro 2.1\n\n$249\n\nBuy\nGet the highlights.\nWatch the film\nHigh definition spacial listening\nAll-new heart rate sensing\nBetter acoustic performance\nLive translation\nHearing Aid capability\n8 hours of listening\n\nAn exceptional spatial listening experience, with high-definition, three-dimensional audio.4\n\nAll-new heart rate sensing. Now you can track your heart rate and calories burned during workouts.5\n\nRedesigned from the inside out for a more secure fit and better acoustic performance.2\n\nLive Translation helps you communicate across languages.6\nAvailable in select languages and regions. For more information, see Feature Availability.\n\nHearing Aid capability7 now features automatic Conversation Boost8 and 67% more battery life in Transparency.9\n\nGet up to 8 hours of listening time with Active Noise Cancellation on a single charge.3\n\nTake a closer look.\nIntelligent noise control\nThe best thing\nyou’ve never\nheard.\nIntroducing the worl",
+    "height": 28918,
+    "canvas": 0,
+    "videos": 16,
+    "screenshot": "captures/02-apple-airpods.jpg",
+    "detail": "captures/02-apple-airpods-detail.jpg",
+    "clip": "clips/02-apple-airpods.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

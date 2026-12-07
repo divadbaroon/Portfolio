@@ -1,0 +1,23 @@
+{
+  "method": "Playwright compositor video, H.264 transcode at native capture cadence. Studies:1s hold,6s forward,1s hold,3s reverse,1s hold. Animatics:60s sequence with1s endpoint holds.",
+  "results": [
+    {
+      "id": "a",
+      "file": "animatic-a.mp4",
+      "bytes": 4646816,
+      "errors": []
+    },
+    {
+      "id": "b",
+      "file": "animatic-b.mp4",
+      "bytes": 4731581,
+      "errors": []
+    },
+    {
+      "id": "c",
+      "file": "animatic-c.mp4",
+      "bytes": 5866336,
+      "errors": []
+    }
+  ]
+}

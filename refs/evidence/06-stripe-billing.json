@@ -1,0 +1,37 @@
+{
+  "id": "06-stripe-billing",
+  "title": "Stripe · Billing",
+  "url": "https://stripe.com/billing",
+  "tags": [
+    "product-demo",
+    "data",
+    "annotation"
+  ],
+  "borrow": "Use a small real-looking data story instead of a decorative dashboard.",
+  "observedAt": "2026-12-07T06:13:40.372Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Stripe Billing | Recurring Payments & Subscription Solutions",
+    "url": "https://stripe.com/billing",
+    "headings": [
+      "Monetize faster with Stripe Billing.Manage pricing, reduce churn, and grow revenue—on one platform.",
+      "One platform to price, meter, bill, invoice, and grow.",
+      "Stripe Billing scales with you.",
+      "Trusted by industry leaders.",
+      "Recognized by top analysts as a leader in billing",
+      "Key Stripe Billing features and platform capabilities",
+      "Optimize every step of your revenue cycle with Stripe and Metronome",
+      "Frequently asked questions",
+      "More resources"
+    ],
+    "text": "Products\nSolutions\nDevelopers\nResources\nPricing\nSign in\nContact sales\nBilling\nOverview\nUsage-based billing\nSubscriptions\nInvoicing\nPricing\nDocs\nMonetize faster with Stripe Billing.Manage pricing, reduce churn, and grow revenue—on one platform.\nStart now\nContact sales\nqueried.com/pricing\ninvoice.stripe.com\nQueried\nProducts\nPricing\nContact\nChoose a plan\nStarter\nBest for individuals\nWhat's included:\n1 seat\n1 domain\n1,000 monthly credits\nSubscribe\nProfessional\nBest value\nBest for growing teams\nWhat's included:\n25 seats\n5 domains\n10,000 monthly credits\nSubscribe\nEnterprise\nBest for large teams\nWhat's included:\nUnlimited seats\nMultiple domains\nUnlimited monthly credits\nContact sales\nEngine 3.4\nBest for small teams\nAPI requests\n10,000 x $0.0015/request\n$15.00\nStorage\n100 GB × $0.023/GB\n$2.30\nBandwidth\n200 GB × $0.045/GB\n$9.00\nCompute time\n25 hrs × $0.40/hr\n$10.00\nEstimated monthly total:\n$36.30\nGet started\nEngine 3.4 Pro\nPopular\nBest for growing teams\nAPI requests\n25,000 x $0.0012/request\n$30.00\nStorage\n250 GB × $0.020/GB\n$5.00\nBandwidth\n500 GB × $0.040/GB\n$20.00\nCompute time\n50 hrs × $0.35/hr\n$17.50\nEstimated monthly total:\n$72.50\nGet started\nPay invoice\nInvoice PDF\n$66.00\nDue June 8\nTo\n",
+    "height": 10747,
+    "canvas": 1,
+    "videos": 0,
+    "screenshot": "captures/06-stripe-billing.jpg",
+    "detail": "captures/06-stripe-billing-detail.jpg",
+    "clip": "clips/06-stripe-billing.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

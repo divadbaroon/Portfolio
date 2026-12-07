@@ -1,0 +1,373 @@
+[
+  {
+    "id": "01-apple-iphone",
+    "title": "Apple \u00b7 iPhone Pro",
+    "url": "https://www.apple.com/iphone-18-pro/",
+    "tags": [
+      "camera",
+      "product-demo",
+      "holds"
+    ],
+    "borrow": "Keep one object on stage while the camera changes its scale; let labels wait until it settles.",
+    "travel": 2400,
+    "wait": 7000
+  },
+  {
+    "id": "02-apple-airpods",
+    "title": "Apple \u00b7 AirPods Pro",
+    "url": "https://www.apple.com/airpods-pro/",
+    "tags": [
+      "camera",
+      "product-demo",
+      "holds"
+    ],
+    "borrow": "Use large isolated objects and generous holds between capability demonstrations.",
+    "travel": 2400,
+    "wait": 7000
+  },
+  {
+    "id": "03-apple-vision",
+    "title": "Apple \u00b7 Vision Pro",
+    "url": "https://www.apple.com/apple-vision-pro/",
+    "tags": [
+      "depth",
+      "camera",
+      "reveal"
+    ],
+    "borrow": "Move from the whole system into its parts while retaining the same focal object."
+  },
+  {
+    "id": "04-apple-macbook",
+    "title": "Apple \u00b7 MacBook Pro",
+    "url": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/",
+    "tags": [
+      "product-demo",
+      "depth",
+      "holds"
+    ],
+    "borrow": "Pair precise component close-ups with short, literal captions.",
+    "travel": 3600,
+    "wait": 2500
+  },
+  {
+    "id": "05-stripe",
+    "title": "Stripe \u00b7 Platform",
+    "url": "https://stripe.com/",
+    "tags": [
+      "product-demo",
+      "data",
+      "annotation"
+    ],
+    "borrow": "Show actual interface fragments doing the job described by the headline."
+  },
+  {
+    "id": "06-stripe-billing",
+    "title": "Stripe \u00b7 Billing",
+    "url": "https://stripe.com/billing",
+    "tags": [
+      "product-demo",
+      "data",
+      "annotation"
+    ],
+    "borrow": "Use a small real-looking data story instead of a decorative dashboard."
+  },
+  {
+    "id": "07-stripe-radar",
+    "title": "Stripe \u00b7 Radar",
+    "url": "https://stripe.com/radar",
+    "tags": [
+      "data",
+      "annotation",
+      "product-demo"
+    ],
+    "borrow": "Tie a risk indicator to a concrete transaction and a human review action."
+  },
+  {
+    "id": "08-linear",
+    "title": "Linear \u00b7 Product system",
+    "url": "https://linear.app/",
+    "tags": [
+      "product-demo",
+      "depth",
+      "holds"
+    ],
+    "borrow": "Keep the surrounding interface quiet so one working example carries the claim."
+  },
+  {
+    "id": "09-linear-plan",
+    "title": "Linear \u00b7 Plan",
+    "url": "https://linear.app/plan",
+    "tags": [
+      "timeline",
+      "product-demo",
+      "annotation"
+    ],
+    "borrow": "Make dates and work items readable before compressing them into a higher-level plan."
+  },
+  {
+    "id": "10-linear-build",
+    "title": "Linear \u00b7 Build",
+    "url": "https://linear.app/build",
+    "tags": [
+      "product-demo",
+      "annotation",
+      "holds"
+    ],
+    "borrow": "Use calm, cropped UI examples with a clear boundary between explanation and evidence."
+  },
+  {
+    "id": "11-vercel",
+    "title": "Vercel \u00b7 Platform",
+    "url": "https://vercel.com/",
+    "tags": [
+      "data",
+      "product-demo",
+      "minimal"
+    ],
+    "borrow": "Borrow the precise monochrome grid and tiny operational labels, not decorative gradients."
+  },
+  {
+    "id": "12-vercel-fluid",
+    "title": "Vercel \u00b7 Fluid compute",
+    "url": "https://vercel.com/fluid",
+    "tags": [
+      "data",
+      "timeline",
+      "annotation"
+    ],
+    "borrow": "Explain a process through a compact diagram whose units remain identifiable."
+  },
+  {
+    "id": "13-rauno-craft",
+    "title": "Rauno Freiberg \u00b7 Craft",
+    "url": "https://rauno.me/craft",
+    "tags": [
+      "shared-element",
+      "interaction",
+      "minimal"
+    ],
+    "borrow": "Use deliberate object-level motion and preserve a visible anchor through each state change."
+  },
+  {
+    "id": "14-rauno-interface",
+    "title": "Rauno Freiberg \u00b7 Interfaces",
+    "url": "https://rauno.me/interfaces",
+    "tags": [
+      "interaction",
+      "annotation",
+      "minimal"
+    ],
+    "borrow": "Use small interactive examples to make design principles inspectable."
+  },
+  {
+    "id": "15-bret-ladder",
+    "title": "Bret Victor \u00b7 Ladder of Abstraction",
+    "url": "https://worrydream.com/LadderOfAbstraction/",
+    "tags": [
+      "data",
+      "interaction",
+      "annotation"
+    ],
+    "borrow": "Carry the same concrete session upward through successive levels of abstraction."
+  },
+  {
+    "id": "16-bret-learnable",
+    "title": "Bret Victor \u00b7 Learnable Programming",
+    "url": "https://worrydream.com/LearnableProgramming/",
+    "tags": [
+      "interaction",
+      "timeline",
+      "annotation"
+    ],
+    "borrow": "Show execution and state next to the code so visitors can follow cause and effect."
+  },
+  {
+    "id": "17-bret-explorable",
+    "title": "Bret Victor \u00b7 Explorable Explanations",
+    "url": "https://worrydream.com/ExplorableExplanations/",
+    "tags": [
+      "interaction",
+      "annotation",
+      "data"
+    ],
+    "borrow": "Let a small visitor action change the explanation immediately, within the same frame."
+  },
+  {
+    "id": "18-ink-localfirst",
+    "title": "Ink & Switch \u00b7 Local-first software",
+    "url": "https://www.inkandswitch.com/local-first/",
+    "tags": [
+      "annotation",
+      "minimal",
+      "holds"
+    ],
+    "borrow": "Use a readable essay rhythm, with evidence adjacent to the claim it supports."
+  },
+  {
+    "id": "19-ink-inkbase",
+    "title": "Ink & Switch \u00b7 Inkbase",
+    "url": "https://www.inkandswitch.com/inkbase/",
+    "tags": [
+      "interaction",
+      "product-demo",
+      "annotation"
+    ],
+    "borrow": "Demonstrate a tool through tangible before-and-after states of the same artifact."
+  },
+  {
+    "id": "20-makingsoftware",
+    "title": "Making Software \u00b7 Visual explanations",
+    "url": "https://www.makingsoftware.com/",
+    "tags": [
+      "annotation",
+      "data",
+      "minimal"
+    ],
+    "borrow": "Use technical diagrams with approachable captions and enough room to inspect them."
+  },
+  {
+    "id": "21-codrops-shape",
+    "title": "Codrops \u00b7 On-scroll Shape Morph",
+    "url": "https://tympanus.net/Development/OnScrollShapeMorph/",
+    "tags": [
+      "mask",
+      "morph",
+      "scroll"
+    ],
+    "borrow": "Use a stable image anchor while its boundary changes; translate the idea to event tiles.",
+    "captureUrl": "http://127.0.0.1:8777/shape/",
+    "sourceRepository": "https://github.com/codrops/OnScrollShapeMorph",
+    "wait": 4000,
+    "travel": 4200
+  },
+  {
+    "id": "22-codrops-grid",
+    "title": "Codrops \u00b7 Grid Scroll / 3D Roll",
+    "url": "https://tympanus.net/Development/ScrollAnimationsGrid/index7.html",
+    "tags": [
+      "blocks",
+      "camera",
+      "scroll"
+    ],
+    "borrow": "Treat many pieces as one coherent field, with staggered travel and a shared destination.",
+    "captureUrl": "http://127.0.0.1:8777/grid/index7.html",
+    "sourceRepository": "https://github.com/codrops/ScrollAnimationsGrid",
+    "wait": 4000,
+    "travel": 4200
+  },
+  {
+    "id": "23-codrops-imagegrid",
+    "title": "Codrops \u00b7 Image to Grid Transition",
+    "url": "https://tympanus.net/Development/ImageToGridTransition/",
+    "tags": [
+      "shared-element",
+      "blocks",
+      "camera"
+    ],
+    "borrow": "Let one detailed object become a cell in a larger system without losing its identity.",
+    "captureUrl": "http://127.0.0.1:8777/imagegrid/dist/",
+    "sourceRepository": "https://github.com/codrops/ImageToGridTransition",
+    "wait": 4000,
+    "travel": 0,
+    "click": ".content__enter",
+    "clipSeconds": 12
+  },
+  {
+    "id": "25-codrops-stack",
+    "title": "Codrops \u00b7 Layout Formations",
+    "url": "https://tympanus.net/Development/OnScrollLayoutFormations/",
+    "tags": [
+      "blocks",
+      "stack",
+      "scroll"
+    ],
+    "borrow": "Assemble the final layout from persistent units, with a pin held until the grouping is complete.",
+    "captureUrl": "http://127.0.0.1:8777/formations/",
+    "sourceRepository": "https://github.com/codrops/OnScrollLayoutFormations",
+    "wait": 4000,
+    "travel": 4200
+  },
+  {
+    "id": "26-gsap-scroll",
+    "title": "GSAP \u00b7 ScrollTrigger",
+    "url": "https://gsap.com/scroll/",
+    "tags": [
+      "scroll",
+      "holds",
+      "camera"
+    ],
+    "borrow": "Give the viewer direct reversible control, with deliberate pinned pauses."
+  },
+  {
+    "id": "27-gsap-showcase",
+    "title": "GSAP \u00b7 Showcase",
+    "url": "https://gsap.com/showcase/",
+    "tags": [
+      "camera",
+      "scroll",
+      "reference-index"
+    ],
+    "borrow": "Compare pacing across finished sites; use this as a discovery index, not a motion pattern."
+  },
+  {
+    "id": "28-awwwards-kpr",
+    "title": "Awwwards \u00b7 KPR",
+    "url": "https://www.awwwards.com/sites/kpr",
+    "tags": [
+      "camera",
+      "depth",
+      "award-case"
+    ],
+    "borrow": "Study a full-site transition system rather than collecting isolated effects."
+  },
+  {
+    "id": "29-awwwards-lusion",
+    "title": "Awwwards \u00b7 Lusion",
+    "url": "https://www.awwwards.com/sites/lusion-v3",
+    "tags": [
+      "depth",
+      "camera",
+      "award-case"
+    ],
+    "borrow": "Look at how a strong opening introduces the motion vocabulary used later."
+  },
+  {
+    "id": "30-lusion",
+    "title": "Lusion \u00b7 Studio",
+    "url": "https://lusion.co/",
+    "tags": [
+      "depth",
+      "camera",
+      "interaction"
+    ],
+    "borrow": "Keep one spatial world continuous across sections; reduce the visual spectacle for this story.",
+    "wait": 10000,
+    "travel": 2100
+  },
+  {
+    "id": "31-kpr",
+    "title": "KPR \u00b7 Story world",
+    "url": "https://kprverse.com/",
+    "tags": [
+      "camera",
+      "mask",
+      "scroll"
+    ],
+    "borrow": "Connect changes of scale with a visible origin so the camera never feels like a slide cut."
+  },
+  {
+    "id": "32-codrops-flip",
+    "title": "Codrops \u00b7 Scroll-based Layout Animations",
+    "url": "https://tympanus.net/Development/ScrollBasedLayoutAnimations/",
+    "tags": [
+      "shared-element",
+      "scroll",
+      "morph"
+    ],
+    "borrow": "Rearrange the same elements between layouts, preserving their order and semantic identity.",
+    "captureUrl": "http://127.0.0.1:8777/flip/",
+    "sourceRepository": "https://github.com/codrops/ScrollBasedLayoutAnimations",
+    "wait": 4000,
+    "travel": 4200
+  }
+]

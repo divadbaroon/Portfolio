@@ -1,0 +1,35 @@
+{
+  "id": "05-stripe",
+  "title": "Stripe · Platform",
+  "url": "https://stripe.com/",
+  "tags": [
+    "product-demo",
+    "data",
+    "annotation"
+  ],
+  "borrow": "Show actual interface fragments doing the job described by the headline.",
+  "observedAt": "2026-12-07T06:13:39.840Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "url": "https://stripe.com/",
+    "headings": [
+      "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.",
+      "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.",
+      "Flexible solutions for every business model.",
+      "The backbone of global commerce",
+      "Powering businesses of all sizes.",
+      "Reliable, extensible infrastructure for every stack.",
+      "What’s happening"
+    ],
+    "text": "Products\nSolutions\nDevelopers\nResources\nPricing\nSign in\nSign in\nContact sales\nGlobal GDP running on Stripe: 1.76211945%\n1.76211945%\nFinancial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.\nFinancial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.\nGet started\nSign up with Google\nFlexible solutions for every business model.\n\nGrow your business with a comprehensive set of payments and financial tools⁠—⁠designed to work individually or together.\n\nAccept and optimize payments globally—online, in person, and through agents\nPay Roastery\nCartsy bezahlen\nShowflix に支払う\nPay Roastery\n$5.46\n€26.89\n¥5,000\n$5.46\nTap, insert, or swipe to pay\nZum Bezahlen Karte auflegen, einführen oder durchziehen\nタップ、挿入、またはスワイプして支払う\nTap, insert, or swipe to pay\nMocha Latte\n$5.50\nLoyalty (10% off)\n-$0.55\nTax\n$0.51\nTotal\n$5.46\nDeluxe-Hemd\n€22.60\nVAT\n€4.29\nSumme\n€26.89\nギフトカード\n¥5,000\n合計\n¥5,000\nMocha Latte\n$5.50\nLoyalty (10% off)\n-$0.55\nTax\n$0.51\nTotal\n$5.46\nContinue\nWeiter\n続行\nContinue\nroaste",
+    "height": 14881,
+    "canvas": 2,
+    "videos": 0,
+    "screenshot": "captures/05-stripe.jpg",
+    "detail": "captures/05-stripe-detail.jpg",
+    "clip": "clips/05-stripe.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

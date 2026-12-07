@@ -1,0 +1,37 @@
+{
+  "id": "19-ink-inkbase",
+  "title": "Ink & Switch · Inkbase",
+  "url": "https://www.inkandswitch.com/inkbase/",
+  "tags": [
+    "interaction",
+    "product-demo",
+    "annotation"
+  ],
+  "borrow": "Demonstrate a tool through tangible before-and-after states of the same artifact.",
+  "observedAt": "2026-12-07T06:14:54.445Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Inkbase: Programmable Ink",
+    "url": "https://www.inkandswitch.com/inkbase/",
+    "headings": [
+      "Inkbase",
+      "Programmable Ink",
+      "Contents",
+      "Programmable sketchbooks",
+      "Inkbase",
+      "Sampling of use cases",
+      "Key Ingredients",
+      "Findings and open questions",
+      "Conclusion"
+    ],
+    "text": "Tenfold: Celebrating 10 Years of Ink & Switch\nInkbase\nProgrammable Ink\nJames Lindenbaum\nSzymon Kaliski\nJoshua Horowitz\nNovember 2022\n\nWith pen and paper, anyone can write a journal entry, draw a diagram, perform a calculation, or sketch a cartoon. Digital tablets like the iPad or reMarkable can adapt pen and paper into the world of digital media. In doing so, they trade away some of paper’s advantages like cheapness and tangibility. In exchange, we get new computational powers like nondestructive editing and ease of transmission. But they have yet to achieve the greatest computational capability of all: the ability to define entirely new computational behaviors—to program.\n\nThe success of spreadsheets demonstrates that users can make effective use of open-ended programmability—to speed computations, explore what-if scenarios, and have thoughts they wouldn’t have had using their analog predecessor (a paper grid and manual calculations).\n\nWhat would be possible if hand-drawn sketches were programmable like spreadsheets?\n\nThis work was presented at the LIVE 2021 Workshop and also as part of our Programmable Ink talk at Strange Loop 2022.\n\nWe welcome your feedback: @inkandswitch or hel",
+    "height": 46716,
+    "canvas": 0,
+    "videos": 37,
+    "screenshot": "captures/19-ink-inkbase.jpg",
+    "detail": "captures/19-ink-inkbase-detail.jpg",
+    "clip": "clips/19-ink-inkbase.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

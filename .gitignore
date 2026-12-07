@@ -34,3 +34,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Research tooling caches (review captures are intentionally tracked in refs/)
+.firecrawl/
+evidence/raw-video/

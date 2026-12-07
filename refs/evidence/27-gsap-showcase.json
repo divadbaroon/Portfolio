@@ -1,0 +1,36 @@
+{
+  "id": "27-gsap-showcase",
+  "title": "GSAP · Showcase",
+  "url": "https://gsap.com/showcase/",
+  "tags": [
+    "camera",
+    "scroll",
+    "reference-index"
+  ],
+  "borrow": "Compare pacing across finished sites; use this as a discovery index, not a motion pattern.",
+  "observedAt": "2026-12-07T06:15:35.879Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "GSAP Showcase",
+    "url": "https://gsap.com/showcase/",
+    "headings": [
+      "GSAP",
+      "Scroll",
+      "SVG",
+      "UI",
+      "Text",
+      "Other",
+      "GSAP",
+      "Connect"
+    ],
+    "text": "Tools\nShowcase\nCommunity\nLearn GSAP\nDocs\nDemos\nLogin/Create Account\nGet GSAP\n\nOTTO\n\nGSAP Showreel 2025\n\nFORMAT\n\nAutopilot\n\nButter\n\nYevgeniya Grab\n\nObys\n\nView all Showreels\n\nObys\n\nOFF+BRAND.\n\nToyFight\n\nMax Milkin\n, Olha Lazarieva\n\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\nSUBMIT YOUR SITE TO THE SHOWCASE\n✦\n\nGSAP Gallery\n\nAll\nSite of the Week\nSite of the Day\nAstro\nPortfolio\nReact\nReduced Motion\nSVG Animation\nScroll Animation\nSvelte\nText Animation\nThree.js\nUI Interactions\nVueJS\nWeb GL\nWebflow\nSite of the Day\nGSAP Core\nLettra\n\nJOYCO\n\nSite of the Week\nScrollTrigger\nCustomEase",
+    "height": 9137,
+    "canvas": 0,
+    "videos": 6,
+    "screenshot": "captures/27-gsap-showcase.jpg",
+    "detail": "captures/27-gsap-showcase-detail.jpg",
+    "clip": "clips/27-gsap-showcase.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

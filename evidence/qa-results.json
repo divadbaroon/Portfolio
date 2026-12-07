@@ -1,0 +1,677 @@
+{
+  "date": "2026-12-07T06:31:50.944Z",
+  "base": "http://localhost:3018",
+  "browsers": {
+    "chromium": {
+      "studies": [
+        {
+          "id": "it-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 8.400000000000091,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "it-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 9.799999999999955,
+          "over25ms": 0,
+          "renderP95": 0.2999999523162842
+        },
+        {
+          "id": "it-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 8.400000000000091,
+          "over25ms": 0,
+          "renderP95": 0.19999992847442627
+        },
+        {
+          "id": "it-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 10.300000000000068,
+          "over25ms": 0,
+          "renderP95": 0.19999992847442627
+        },
+        {
+          "id": "it-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.299999999999955,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "tb-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10,
+          "over25ms": 0,
+          "renderP95": 0.30000007152557373
+        },
+        {
+          "id": "tb-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.399999999999977,
+          "over25ms": 0,
+          "renderP95": 0.30000007152557373
+        },
+        {
+          "id": "tb-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 9.899999999999977,
+          "over25ms": 0,
+          "renderP95": 0.30000007152557373
+        },
+        {
+          "id": "tb-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.299999999999955,
+          "over25ms": 0,
+          "renderP95": 0.2999999523162842
+        },
+        {
+          "id": "tb-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.299999999999955,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "bp-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.300000000000068,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "bp-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 10.199999999999989,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "bp-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 10,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "bp-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 10,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "bp-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 9.700000000000045,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "pa-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 10.099999999999966,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "pa-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 9.300000000000011,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "pa-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000011,
+          "frameP95": 10.299999999999955,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "pa-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 9.799999999999997,
+          "over25ms": 0,
+          "renderP95": 0.20000004768371582
+        },
+        {
+          "id": "pa-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.300000000000068,
+          "frameP95": 9.599999999999966,
+          "over25ms": 0,
+          "renderP95": 0.19999992847442627
+        }
+      ],
+      "errors": []
+    },
+    "firefox": {
+      "studies": [
+        {
+          "id": "it-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.440000000000055,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.399999999999977,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.360000000000014,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.340000000000003,
+          "frameP95": 8.360000000000014,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.5,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.379999999999995,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.419999999999987,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.420000000000002,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.439999999999998,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.360000000000014,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 9.100000000000023,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 9.540000000000077,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 9.100000000000023,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.580000000000041,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 10.139999999999986,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 9.800000000000011,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.400000000000091,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.759999999999991,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999975,
+          "frameP95": 8.700000000000017,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 8.339999999999918,
+          "frameP95": 8.399999999999977,
+          "over25ms": 0,
+          "renderP95": 1
+        }
+      ],
+      "errors": []
+    },
+    "webkit": {
+      "studies": [
+        {
+          "id": "it-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "it-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "tb-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "bp-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-1",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-2",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-3",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-4",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        },
+        {
+          "id": "pa-5",
+          "atoms": 12,
+          "reversible": true,
+          "finite": true,
+          "frameMedian": 17,
+          "frameP95": 18,
+          "over25ms": 0,
+          "renderP95": 1
+        }
+      ],
+      "errors": []
+    }
+  },
+  "content": {
+    "A-minimal": {
+      "frames": 7,
+      "width": 390
+    },
+    "A-rich": {
+      "frames": 7,
+      "width": 390
+    },
+    "B-minimal": {
+      "frames": 7,
+      "width": 390
+    },
+    "B-rich": {
+      "frames": 7,
+      "width": 390
+    },
+    "C-minimal": {
+      "frames": 7,
+      "width": 390
+    },
+    "C-rich": {
+      "frames": 7,
+      "width": 390
+    },
+    "local": {
+      "output": "DEMO STRUCTURE CHECK · 2 / 2 constructs found.\nNursery + start_soon. Python was not executed.",
+      "requests": [],
+      "resetEvents": 0
+    }
+  },
+  "routes": {
+    "/research/lab": {
+      "status": 200,
+      "width": 390,
+      "viewport": 390
+    },
+    "/research/lab/content": {
+      "status": 200,
+      "width": 390,
+      "viewport": 390
+    },
+    "/research/lab/animatics": {
+      "status": 200,
+      "width": 390,
+      "viewport": 390
+    },
+    "/research/lab/prototype/it-1": {
+      "status": 200,
+      "width": 390,
+      "viewport": 390
+    }
+  },
+  "reducedMotion": {
+    "progress": "100%"
+  }
+}

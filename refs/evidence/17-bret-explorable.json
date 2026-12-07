@@ -1,0 +1,33 @@
+{
+  "id": "17-bret-explorable",
+  "title": "Bret Victor · Explorable Explanations",
+  "url": "https://worrydream.com/ExplorableExplanations/",
+  "tags": [
+    "interaction",
+    "annotation",
+    "data"
+  ],
+  "borrow": "Let a small visitor action change the explanation immediately, within the same frame.",
+  "observedAt": "2026-12-07T06:14:43.784Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Explorable Explanations",
+    "url": "https://worrydream.com/ExplorableExplanations/",
+    "headings": [
+      "Explorable Explanations",
+      "1. Reactive Documents",
+      "2. Explorable Examples",
+      "3. Contextual Information",
+      "4. What to do?"
+    ],
+    "text": "Explorable Explanations\nBret Victor / March 10, 2011\npostscript, February 2024\n\nWhat does it mean to be an active reader?\n\nAn active reader asks questions, considers alternatives, questions assumptions, and even questions the trustworthiness of the author. An active reader tries to generalize specific examples, and devise specific examples for generalities. An active reader doesn't passively sponge up information, but uses the author's argument as a springboard for critical thought and deep understanding.\n\nDo our reading environments encourage active reading? Or do they utterly oppose it? A typical reading tool, such as a book or website, displays the author's argument, and nothing else. The reader's line of thought remains internal and invisible, vague and speculative. We form questions, but can't answer them. We consider alternatives, but can't explore them. We question assumptions, but can't verify them. And so, in the end, we blindly trust, or blindly don't, and we miss the deep understanding that comes from dialogue and exploration.\n\nExplorable Explanations is my umbrella project for ideas that enable and encourage truly active reading. The goal is to change people's relations",
+    "height": 6399,
+    "canvas": 5,
+    "videos": 0,
+    "screenshot": "captures/17-bret-explorable.jpg",
+    "detail": "captures/17-bret-explorable-detail.jpg",
+    "clip": "clips/17-bret-explorable.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

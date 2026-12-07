@@ -1,0 +1,27 @@
+{
+  "id": "13-rauno-craft",
+  "title": "Rauno Freiberg · Craft",
+  "url": "https://rauno.me/craft",
+  "tags": [
+    "shared-element",
+    "interaction",
+    "minimal"
+  ],
+  "borrow": "Use deliberate object-level motion and preserve a visible anchor through each state change.",
+  "observedAt": "2026-12-07T06:14:22.787Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Craft",
+    "url": "https://rauno.me/craft",
+    "headings": [],
+    "text": "Posters\nAugust 2026\nHistory of Software Design\nFebruary 2026\nView Production\nDevouring Details\nJuly 2025\nView Production\nInline Conversion\nNovember 2024\nToolbar Morph\nSeptember 2024\nX-Ray Interaction\nMay 2024\nView Production\nBlur Reveal\nApril 2024\nWord Lookup\nJanuary 2024\nSwiftUI Dock\nDecember 2023\nInvisible Details of Interaction Design\nJuly 2023\nRead Essay\nSwiftUI MercuryOS\nDesigned by Jason Yuan\nExclusion Tabs\nMarch 2023\nView Prototype\nVanish Input\nJanuary 2023\nView Prototype\nWheel Input\nJanuary 2023\nView Prototype\nPreview Comments\nDecember 2022\nVercel Footer\nNovember 2022\nView Prototype\nBrowser History\nOctober 2022\nGooey Shader\nSeptember 2022\nTangerine Shader\nSeptember 2022\nSignatures\nJuly 2022\nUndefined Branding\nJuly 2022\nAnimated Typing\nMay 2022\nBlurred Icons\nMarch 2022\nUser Interface Gallery\nFebruary 2022\nInput\nNovember 2021\nHold Enter to confirm\nNovember 2021\nDD System\nJune 2026\nView Production\nNovelty\nFebruary 2026\nRead Essay\nTestimonials\nSeptember 2025\nView Production\nSidebar\nFebruary 2025\nSpatial Tooltip\nSeptember 2024\nStaggered Text\nAugust 2024\nLogo Carousel\nMay 2024\nView Prototype\nWheel Interface\nApril 2024\nContrasting Aesthetics\nJanuary 2024\nRead Essay\nSwiftUI Video S",
+    "height": 8605,
+    "canvas": 0,
+    "videos": 68,
+    "screenshot": "captures/13-rauno-craft.jpg",
+    "detail": "captures/13-rauno-craft-detail.jpg",
+    "clip": "clips/13-rauno-craft.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

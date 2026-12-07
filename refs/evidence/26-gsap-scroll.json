@@ -1,0 +1,44 @@
+{
+  "id": "26-gsap-scroll",
+  "title": "GSAP · ScrollTrigger",
+  "url": "https://gsap.com/scroll/",
+  "tags": [
+    "scroll",
+    "holds",
+    "camera"
+  ],
+  "borrow": "Give the viewer direct reversible control, with deliberate pinned pauses.",
+  "observedAt": "2026-12-07T06:15:25.929Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Scroll | GSAP",
+    "url": "https://gsap.com/scroll/",
+    "headings": [
+      "Scroll",
+      "Scroll Plugins",
+      "ScrollTrigger",
+      "Pin, Scrub,Debug",
+      "ScrollSmoother",
+      "It’s smooth like butter",
+      "Create mesmerising effects",
+      "Seamlessly integrated",
+      "Back to Basics with Observer",
+      "Buttery Smooth Scrolling With GSAP Scroll Plugins",
+      "GSAP",
+      "Scroll",
+      "SVG",
+      "UI",
+      "Text",
+      "Other"
+    ],
+    "text": "Skip to main content\n\nGSAP is now free for everyone, thanks to Webflow's support!\n\nTools\nShowcase\nCommunity\nLearn GSAP\nDocs\nDemos\nLogin/Create Account\nGet GSAP\nScroll\n\nGSAP allows you to create jaw dropping scroll effects with minimal code for maximum impact.\n\nScroll Plugins\n\nInfinitely Flexible,\nHighly Optimised\n\nDebounced events, pre-calculated intersection points, synced updates and throttled resize recalculations. We tackle performance headaches so you can focus on the fun stuff.\n\nSlide, zoom, morph, draw. Link any GSAP animation to scroll - it’s completely framework agnostic.\n\nScrollTrigger\n\nReady, Set,\nScroll\n\nTell stunning and interactive stories. Give any tween or timeline a ScrollTrigger with just one line of code or customise as needed.\n\ngsap.timeline({\n  scrollTrigger: {\n    scrub: 1,\n    trigger: \".scroll-trigger-ready__worm-wrap\",\n    start: \"top 90%\",\n    end: \"bottom 30%\",\n  },\n});\nDemos\nDocs\n\nStart\n\nEnd\n\nPin, Scrub,\nDebug\n\nPin sections in place, scrub through animations with the scrollbar, and debug easily by enabling visual markers.\n\nconst tl = gsap.timeline({\n  scrollTrigger: {\n    scrub: 1,\n    pin: true,\n    trigger: \"#pin-windmill\",\n    start: \"50% 50%\",\n    en",
+    "height": 15950,
+    "canvas": 0,
+    "videos": 14,
+    "screenshot": "captures/26-gsap-scroll.jpg",
+    "detail": "captures/26-gsap-scroll-detail.jpg",
+    "clip": "clips/26-gsap-scroll.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

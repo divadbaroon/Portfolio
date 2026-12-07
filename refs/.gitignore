@@ -1,0 +1,12 @@
+.source-cache/
+.raw-video/
+.source-server.log
+review-*.html
+review-*.jpg
+film-review-*.html
+film-review-*.jpg
+build-review.cjs
+build-film-review.cjs
+filmstrips/
+*-motion-review.jpg
+*.log

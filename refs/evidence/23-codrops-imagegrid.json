@@ -1,0 +1,37 @@
+{
+  "id": "23-codrops-imagegrid",
+  "title": "Codrops · Image to Grid Transition",
+  "url": "https://tympanus.net/Development/ImageToGridTransition/",
+  "tags": [
+    "shared-element",
+    "blocks",
+    "camera"
+  ],
+  "borrow": "Let one detailed object become a cell in a larger system without losing its identity.",
+  "captureUrl": "http://127.0.0.1:8777/imagegrid/dist/",
+  "sourceRepository": "https://github.com/codrops/ImageToGridTransition",
+  "wait": 4000,
+  "travel": 0,
+  "click": ".content__enter",
+  "clipSeconds": 12,
+  "observedAt": "2026-12-07T06:20:08.808Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Image To Grid Transition | Codrops",
+    "url": "http://127.0.0.1:8777/imagegrid/dist/",
+    "headings": [
+      "Image To Grid Transition",
+      "Siobhan O'dwaya",
+      "Siobhan O'dwaya"
+    ],
+    "text": "Image To Grid Transition\n\n\nPrevious demo\nSIOBHAN\nO'DWAYA\nEnter\nSIOBHAN\nO'DWAYA\nCarrutha Method\nMaria Coluga\nGabeta Quest\nLithera Britta\nFranka Oumata\nManata Poly\nGhata Manabra\nTamara Shubaya\nLinda Christa\nDaniela Walters\nMaria Del Mar",
+    "height": 800,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/23-codrops-imagegrid.jpg",
+    "detail": "captures/23-codrops-imagegrid-detail.jpg",
+    "clip": "clips/23-codrops-imagegrid.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

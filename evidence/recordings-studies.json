@@ -1,0 +1,125 @@
+{
+  "method": "Playwright compositor video, H.264 transcode at native capture cadence. Studies:1s hold,6s forward,1s hold,3s reverse,1s hold. Animatics:60s sequence with1s endpoint holds.",
+  "results": [
+    {
+      "id": "it-1",
+      "file": "it-1.mp4",
+      "bytes": 1348858,
+      "errors": []
+    },
+    {
+      "id": "it-3",
+      "file": "it-3.mp4",
+      "bytes": 1093844,
+      "errors": []
+    },
+    {
+      "id": "it-4",
+      "file": "it-4.mp4",
+      "bytes": 2053609,
+      "errors": []
+    },
+    {
+      "id": "it-5",
+      "file": "it-5.mp4",
+      "bytes": 2039014,
+      "errors": []
+    },
+    {
+      "id": "tb-1",
+      "file": "tb-1.mp4",
+      "bytes": 705748,
+      "errors": []
+    },
+    {
+      "id": "tb-2",
+      "file": "tb-2.mp4",
+      "bytes": 983529,
+      "errors": []
+    },
+    {
+      "id": "tb-3",
+      "file": "tb-3.mp4",
+      "bytes": 875143,
+      "errors": []
+    },
+    {
+      "id": "tb-4",
+      "file": "tb-4.mp4",
+      "bytes": 1176367,
+      "errors": []
+    },
+    {
+      "id": "tb-5",
+      "file": "tb-5.mp4",
+      "bytes": 1025103,
+      "errors": []
+    },
+    {
+      "id": "bp-1",
+      "file": "bp-1.mp4",
+      "bytes": 322274,
+      "errors": []
+    },
+    {
+      "id": "bp-2",
+      "file": "bp-2.mp4",
+      "bytes": 535076,
+      "errors": []
+    },
+    {
+      "id": "bp-3",
+      "file": "bp-3.mp4",
+      "bytes": 513210,
+      "errors": []
+    },
+    {
+      "id": "bp-4",
+      "file": "bp-4.mp4",
+      "bytes": 680984,
+      "errors": []
+    },
+    {
+      "id": "bp-5",
+      "file": "bp-5.mp4",
+      "bytes": 454264,
+      "errors": []
+    },
+    {
+      "id": "pa-1",
+      "file": "pa-1.mp4",
+      "bytes": 399289,
+      "errors": []
+    },
+    {
+      "id": "pa-2",
+      "file": "pa-2.mp4",
+      "bytes": 536611,
+      "errors": []
+    },
+    {
+      "id": "pa-3",
+      "file": "pa-3.mp4",
+      "bytes": 502218,
+      "errors": []
+    },
+    {
+      "id": "pa-4",
+      "file": "pa-4.mp4",
+      "bytes": 531127,
+      "errors": []
+    },
+    {
+      "id": "pa-5",
+      "file": "pa-5.mp4",
+      "bytes": 537960,
+      "errors": []
+    },
+    {
+      "id": "it-2",
+      "file": "it-2.mp4",
+      "bytes": 1426425,
+      "errors": []
+    }
+  ]
+}

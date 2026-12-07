@@ -1,0 +1,36 @@
+{
+  "id": "18-ink-localfirst",
+  "title": "Ink & Switch · Local-first software",
+  "url": "https://www.inkandswitch.com/local-first/",
+  "tags": [
+    "annotation",
+    "minimal",
+    "holds"
+  ],
+  "borrow": "Use a readable essay rhythm, with evidence adjacent to the claim it supports.",
+  "observedAt": "2026-12-07T06:14:43.832Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Local-first software: You own your data, in spite of the cloud",
+    "url": "https://www.inkandswitch.com/essay/local-first/",
+    "headings": [
+      "Local-first software",
+      "You own your data, in spite of the cloud",
+      "Contents",
+      "Motivation: collaboration and ownership",
+      "Seven ideals for local-first software",
+      "Existing data storage and sharing models",
+      "Towards a better future",
+      "Conclusions"
+    ],
+    "text": "Tenfold: Celebrating 10 Years of Ink & Switch\nLocal-first software\nYou own your data, in spite of the cloud\nMartin Kleppmann\nAdam Wiggins\nPeter van Hardenberg\nMark McGranaghan\nApril 2019\n\nCloud apps like Google Docs and Trello are popular because they enable real-time collaboration with colleagues, and they make it easy for us to access our work from all of our devices. However, by centralizing data storage on servers, cloud apps also take away ownership and agency from users. If a service shuts down, the software stops functioning, and data created with that software is lost.\n\nIn this article we propose “local-first software”: a set of principles for software that enables both collaboration and ownership for users. Local-first ideals include the ability to work offline and collaborate across multiple devices, while also improving the security, privacy, long-term preservation, and user control of data.\n\nWe survey existing approaches to data storage and sharing, ranging from email attachments to web apps to Firebase-backed mobile apps, and we examine the trade-offs of each. We look at Conflict-free Replicated Data Types (CRDTs): data structures that are multi-user from the ground up",
+    "height": 36931,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/18-ink-localfirst.jpg",
+    "detail": "captures/18-ink-localfirst-detail.jpg",
+    "clip": "clips/18-ink-localfirst.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

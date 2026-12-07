@@ -1,0 +1,34 @@
+{
+  "id": "32-codrops-flip",
+  "title": "Codrops · Scroll-based Layout Animations",
+  "url": "https://tympanus.net/Development/ScrollBasedLayoutAnimations/",
+  "tags": [
+    "shared-element",
+    "scroll",
+    "morph"
+  ],
+  "borrow": "Rearrange the same elements between layouts, preserving their order and semantic identity.",
+  "captureUrl": "http://127.0.0.1:8777/flip/",
+  "sourceRepository": "https://github.com/codrops/ScrollBasedLayoutAnimations",
+  "wait": 4000,
+  "travel": 4200,
+  "observedAt": "2026-12-07T06:17:24.719Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "On-Scroll Image Layout Animations | Codrops",
+    "url": "http://127.0.0.1:8777/flip/",
+    "headings": [
+      "On-Scroll Image Layout Animations",
+      "Creativity\n\t\t\t\t\tRedefined"
+    ],
+    "text": "On-Scroll Image Layout Animations\nArticle\nAll demos\nGitHub\n#scroll\n#gsap\nLayouts\n01\n02\nProject\nAI Art\nDate\nJuly, 2023\nCreativity Redefined\nMission\n\nThe AI-Art Project is a transformative initiative dedicated to exploring the immense impact of AI-generated art on the art world and artists. We aim to discover and promote exceptional AI-generated artworks that push the boundaries of creativity, redefine traditional practices, and provoke thought.\n\nThrough collaborations with artists, workshops, and educational programs, we empower artists to leverage AI as a tool for exploration, expanding their artistic horizons and embracing new forms of expression.\n\nWithin this meticulously arranged AI-generated ensemble lies a tantalizing facade, captivating our gaze. Yet, as we search for the soul of human expression, we question whether algorithms can truly embody the essence of authentic art.\nEthical Considerations\n\nThe emergence of AI-generated art raises ethical questions and concerns. One of the key challenges is navigating the boundaries of authorship and ownership. Determining the role of AI algorithms and their creators in the artistic process, as well as addressing issues of attribution ",
+    "height": 41390,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/32-codrops-flip.jpg",
+    "detail": "captures/32-codrops-flip-detail.jpg",
+    "clip": "clips/32-codrops-flip.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

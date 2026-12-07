@@ -1,0 +1,36 @@
+{
+  "id": "16-bret-learnable",
+  "title": "Bret Victor · Learnable Programming",
+  "url": "https://worrydream.com/LearnableProgramming/",
+  "tags": [
+    "interaction",
+    "timeline",
+    "annotation"
+  ],
+  "borrow": "Show execution and state next to the code so visitors can follow cause and effect.",
+  "observedAt": "2026-12-07T06:14:33.197Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Learnable Programming",
+    "url": "https://worrydream.com/LearnableProgramming/",
+    "headings": [
+      "Learnable Programming",
+      "Read the vocabulary",
+      "Follow the flow",
+      "See the state",
+      "Create by reacting",
+      "Create by abstracting",
+      "Language",
+      "Okay then!"
+    ],
+    "text": "LEARNABLE PROGRAMMING\nDesigning a programming system for understanding programs\nBret Victor / September 2012\n\nHere's a trick question: How do we get people to understand programming?\n\nKhan Academy recently launched an online environment for learning to program. It offers a set of tutorials based on the JavaScript and Processing languages, and features a \"live coding\" environment, where the program's output updates as the programmer types.\n\nBecause my work was cited as an inspiration for the Khan system, I felt I should respond with two thoughts about learning:\n\nProgramming is a way of thinking, not a rote skill. Learning about \"for\" loops is not learning to program, any more than learning about pencils is learning to draw.\nPeople understand what they can see. If a programmer cannot see what a program is doing, she can't understand it.\n\nThus, the goals of a programming system should be:\n\nto support and encourage powerful ways of thinking\nto enable programmers to see and understand the execution of their programs\n\nA live-coding Processing environment addresses neither of these goals. JavaScript and Processing are poorly-designed languages that support weak ways of thinking, and ignor",
+    "height": 34365,
+    "canvas": 28,
+    "videos": 27,
+    "screenshot": "captures/16-bret-learnable.jpg",
+    "detail": "captures/16-bret-learnable-detail.jpg",
+    "clip": "clips/16-bret-learnable.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

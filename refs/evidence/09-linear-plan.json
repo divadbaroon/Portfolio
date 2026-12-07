@@ -1,0 +1,36 @@
+{
+  "id": "09-linear-plan",
+  "title": "Linear · Plan",
+  "url": "https://linear.app/plan",
+  "tags": [
+    "timeline",
+    "product-demo",
+    "annotation"
+  ],
+  "borrow": "Make dates and work items readable before compressing them into a higher-level plan.",
+  "observedAt": "2026-12-07T06:14:01.263Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Linear – Plan and navigate from idea to launch",
+    "url": "https://linear.app/plan",
+    "headings": [
+      "Plan and navigate from idea to launch",
+      "Manage projectsend-to-end",
+      "Shape your product ideas",
+      "Coordinate strategicproduct initiatives",
+      "Map out yourproduct journey",
+      "Keep a pulse onproduct progress",
+      "Data to enhanceyour intuition",
+      "Built for the future. Available today."
+    ],
+    "text": "Skip to content →\nProduct\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up\nPlanning and monitoring\nPlan and navigate \nfrom idea to launch\nManage projects\nend-to-end\n\nCoordinate larger pieces of work across multiple people and teams. Move seamlessly between ideation and execution.\n\nProjects\n+\nOverview\nActivity\nCustomers\nIssues\nClose the gap between planning and building\n\nConsolidate project specs, documents, issues, customer feedback, and updates in one centralized location.\n\nMilestones and dependencies\n\nHighlight key dates and map out critical paths between projects to streamline resource allocation and execution.\n\nPredict project outcomes\n\nUnderstand how your project is progressing and when it’s likely to complete, with scope and velocity visualized over time.\n\nOff Track\nLaunch postponed until legal issues are resolved\nDec 12\nAt Risk\nProject will likely delay with scope changes\nDec 10\nOn Track\nWe are ready to launch next Thursday\nDec 10\nOff Track\nLaunch postponed until legal issues are resolved\nDec 12\nAt Risk\nProject will likely delay with scope changes\nDec 10\nOn Track\nWe are ready to launch next Thursday\nDec 10\nKeep everyone up-to-date…\n\nCommunicate health and progress\nwith",
+    "height": 14837,
+    "canvas": 0,
+    "videos": 1,
+    "screenshot": "captures/09-linear-plan.jpg",
+    "detail": "captures/09-linear-plan-detail.jpg",
+    "clip": "clips/09-linear-plan.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

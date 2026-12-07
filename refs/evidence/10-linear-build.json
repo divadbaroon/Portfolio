@@ -1,0 +1,37 @@
+{
+  "id": "10-linear-build",
+  "title": "Linear · Build",
+  "url": "https://linear.app/build",
+  "tags": [
+    "product-demo",
+    "annotation",
+    "holds"
+  ],
+  "borrow": "Use calm, cropped UI examples with a clear boundary between explanation and evidence.",
+  "observedAt": "2026-12-07T06:14:01.623Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Linear – Move work forward across teams and agents",
+    "url": "https://linear.app/build",
+    "headings": [
+      "Move work forward across teams and agents",
+      "Delegate, automate, and orchestrate work",
+      "Build momentum with Cycles",
+      "Streamline work across tools",
+      "PowerfulGit automations",
+      "Faster reviews,fewer bottlenecks",
+      "Reviews with direction",
+      "Release management",
+      "Built for the future. Available today."
+    ],
+    "text": "Skip to content →\nProduct\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up\nBuild, review and ship\nMove work forward \nacross teams and agents\nDelegate, automate, and orchestrate work\n\nBuild and deploy AI agents that work alongside your team. Work on complex tasks together or delegate entire issues end-to-end.\n\nAgents\n+\nMWT-2703\nRefactor sonic crawler\n1 / 84\nArtificial teammates. Natural collaboration.\n\nLinear is built for multiplayer work with AI. You can assign agents to any issue and mention them in comment threads, just like any other member of your team.\n\nAgents for every use case, at your command\n\nChoose from a variety of AI agents and start delegating work, from code generation to other technical tasks. Or build your own agent.\n\nOrchestrate issues at scale\n\nDelegate multiple issues in parallel\nand monitor the agent’s progress.\n\nGo from issue to code instantly\n\nOpen any issue directly in your AI coding tool of choice preloaded with full context and a custom prompt.\n\nBacklog hygiene, automated\n\nKeep your backlog clean and uncluttered with Linear’s auto-closing and auto-archiving features.\n\nBuild momentum with Cycles\n\nCycles focus your team on what work should happen next. ",
+    "height": 15273,
+    "canvas": 0,
+    "videos": 1,
+    "screenshot": "captures/10-linear-build.jpg",
+    "detail": "captures/10-linear-build-detail.jpg",
+    "clip": "clips/10-linear-build.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

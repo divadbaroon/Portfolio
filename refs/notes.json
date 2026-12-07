@@ -1,0 +1,157 @@
+{
+  "01-apple-iphone": {
+    "kind": "Product story",
+    "observation": "Dark product close-up, large quiet labels, and a long vertical sequence around one device. The capture gives the sense of a fixed product stage; some later media loads are incomplete in headless Chromium.",
+    "captureNote": "Live browser capture. Product media is resource-heavy; use the source in a normal browser to judge the full image sequence."
+  },
+  "02-apple-airpods": {
+    "kind": "Product story",
+    "observation": "An isolated pair of earbuds sits above large type on a near-white field. Later sections change scale and combine product imagery with short capability captions.",
+    "captureNote": "Live browser capture. Some lazy product media appears late; the opening view and captured typography are reliable."
+  },
+  "03-apple-vision": {
+    "kind": "Product story",
+    "observation": "The page moves from the headset into full-frame scenes of its use. Large centered captions sit on the same image field rather than in separate presentation slides.",
+    "captureNote": "Live browser capture; the excerpt covers the opening explanation and spatial-use scenes, not the entire product page."
+  },
+  "04-apple-macbook": {
+    "kind": "Product story",
+    "observation": "The dedicated display product story uses a dark stage and precise device imagery. This is a better camera and component reference than the MacBook comparison landing page.",
+    "captureNote": "Live browser capture of the dedicated Liquid Retina XDR product page. The PROLED story overloaded the software renderer and was not retained."
+  },
+  "05-stripe": {
+    "kind": "Product demonstration",
+    "observation": "Product cards mix short operational labels with small UI fragments and data. The capture also shows large visual breaks between modules.",
+    "captureNote": "Live scroll excerpt. The useful reference is concrete interface evidence and pacing; the saturated palette is outside this brief."
+  },
+  "06-stripe-billing": {
+    "kind": "Product demonstration",
+    "observation": "Billing plans, subscription controls, and a usage chart appear beside concise feature explanations. The examples make an otherwise abstract service tangible.",
+    "captureNote": "Live scroll excerpt. This is a content-density and diagram reference, not evidence of a shared-element morph."
+  },
+  "07-stripe-radar": {
+    "kind": "Product demonstration",
+    "observation": "A compact transaction interface gives a concrete object to an abstract risk concept. Later panels connect the feature to integration and review workflows.",
+    "captureNote": "Live scroll excerpt. Borrow the concrete example and its labels, not any displayed risk values."
+  },
+  "08-linear": {
+    "kind": "Product story",
+    "observation": "A dark interface stage carries working issue and code examples. Fine borders and restrained headings let the details of the product remain legible.",
+    "captureNote": "Live scroll excerpt. Strong reference for the all-dark, rich-density branch of the design space."
+  },
+  "09-linear-plan": {
+    "kind": "Product story",
+    "observation": "The opening uses a field of small objects before moving into planning screens. Project details and larger plans are shown as different views of related work.",
+    "captureNote": "Live scroll excerpt. Useful for scale changes between individual event and aggregate pattern."
+  },
+  "10-linear-build": {
+    "kind": "Product story",
+    "observation": "Dark UI examples sit in generous space. An isometric diagram at the end of the excerpt separates related system components into readable planes.",
+    "captureNote": "Live scroll excerpt. The diagram framing supports the exploded-stack family."
+  },
+  "11-vercel": {
+    "kind": "Product story",
+    "observation": "A monochrome grid, small interface examples, and sharp type create a technical but readable page. Large spacing separates each system capability.",
+    "captureNote": "Live scroll excerpt. Use as a restraint and layout reference; avoid importing its branding or assets."
+  },
+  "12-vercel-fluid": {
+    "kind": "Process diagram",
+    "observation": "A timeline-like diagram places short work intervals in lanes next to the explanation. Empty space and thin rules make the process easy to scan.",
+    "captureNote": "Live scroll excerpt. Most useful for telemetry-to-behavior grouping and minimal density."
+  },
+  "13-rauno-craft": {
+    "kind": "Interaction collection",
+    "observation": "A dense gallery contains small, focused interface experiments: controls, cards, overlays, and spatial stacks. The individual examples keep movement close to its trigger.",
+    "captureNote": "Live scroll excerpt of the collection. It does not exercise every embedded demo; individual source examples remain available from the live page."
+  },
+  "14-rauno-interface": {
+    "kind": "Design guidelines",
+    "observation": "A narrow, highly readable document organizes concrete interface rules under short headings. Motion and optimization guidance emphasize proportional changes and offscreen pauses.",
+    "captureNote": "Static editorial reference. The clip records reading rhythm, not a scroll animation. Guidelines are not blanket rules for the slower storytelling transitions."
+  },
+  "15-bret-ladder": {
+    "kind": "Explorable essay",
+    "observation": "The same road-and-car example is carried through progressively more abstract diagrams. Text, control rules, and aggregate views stay close enough to compare.",
+    "captureNote": "Live reading excerpt. The capture follows the essay; it does not exercise every simulation control."
+  },
+  "16-bret-learnable": {
+    "kind": "Explorable essay",
+    "observation": "Code, visible state, and explanatory annotations are placed side by side. The essay repeatedly turns hidden computation into something that can be inspected.",
+    "captureNote": "Live reading excerpt. Use the relationship between code and output, not the essay's more colorful visual surface."
+  },
+  "17-bret-explorable": {
+    "kind": "Explorable essay",
+    "observation": "Examples sit directly within the argument, making variables and consequences available in context. This supports a hands-on explanation without a separate application shell.",
+    "captureNote": "Live reading excerpt. Interactive examples were visible; the clip is not a full interaction test."
+  },
+  "18-ink-localfirst": {
+    "kind": "Research essay",
+    "observation": "The essay pairs a calm text column with figures and small marginal explanations. The white space makes a long technical account feel inspectable.",
+    "captureNote": "Static editorial reference. Useful for caption rhythm and honest evidence framing rather than transition mechanics."
+  },
+  "19-ink-inkbase": {
+    "kind": "Research demonstration",
+    "observation": "The article moves from physical handwriting to programmable sketches while showing concrete artifacts. Figures and captions explain what changes and why it matters.",
+    "captureNote": "Live reading excerpt. This captures the article layout and artifacts, not all embedded demonstrations."
+  },
+  "20-makingsoftware": {
+    "kind": "Visual explainer",
+    "observation": "A technical exploded drawing separates parts into a vertical stack beside short prose. The diagram has labels, clear spacing, and a persistent central axis.",
+    "captureNote": "Live scroll excerpt. Strong reference for a grayscale exploded stack and annotations; the source's blue linework is not part of the intended palette."
+  },
+  "21-codrops-shape": {
+    "kind": "Motion demo \u00b7 source replay",
+    "observation": "The same image field changes silhouette and scale across a pinned, scroll-driven sequence. Type and imagery share a clear visual center.",
+    "captureNote": "The live demo returned a Cloudflare challenge. Captured the official public GitHub source locally, unmodified. Its clip-path implementation is a visual reference; the lab uses transform/opacity-only equivalents."
+  },
+  "22-codrops-grid": {
+    "kind": "Motion demo \u00b7 source replay",
+    "observation": "Individual image cards rotate through a shallow 3D field as they pass the viewport. Their identity remains visible while their orientation changes.",
+    "captureNote": "The live demo returned a Cloudflare challenge. Captured variation 07 from official public GitHub source locally, unmodified. Headless recording is not a source-site performance benchmark."
+  },
+  "23-codrops-imagegrid": {
+    "kind": "Interaction demo \u00b7 source replay",
+    "observation": "Activating Enter transforms a large image into part of a wider image grid. This is a concrete example of moving from a focal object to system context.",
+    "captureNote": "The live demo returned a Cloudflare challenge. Captured official public GitHub source locally, unmodified, and clicked Enter. This reference is click-triggered; the lab must make its equivalent scroll-scrubbed and reversible."
+  },
+  "25-codrops-stack": {
+    "kind": "Motion demo \u00b7 source replay",
+    "observation": "A pinned composition assembles image units into a readable layout. The units visibly travel into their final arrangement instead of simply appearing there.",
+    "captureNote": "The live demo returned a Cloudflare challenge. Captured official OnScrollLayoutFormations GitHub source locally, unmodified."
+  },
+  "26-gsap-scroll": {
+    "kind": "Motion system",
+    "observation": "Large, brightly colored geometric elements introduce scroll capabilities, followed by explanatory sections and demonstrations. The excerpt shows deliberate staging and changes in visual scale.",
+    "captureNote": "Live scroll excerpt. Borrow pacing and reversible control; its palette and playful surface are outside the brief."
+  },
+  "27-gsap-showcase": {
+    "kind": "Discovery index",
+    "observation": "A showreel and case-study grid provide examples of finished motion systems. The index is useful for comparing overall pacing and narrative scope.",
+    "captureNote": "Live scroll excerpt of the showcase index, not a recording of every linked site."
+  },
+  "28-awwwards-kpr": {
+    "kind": "Award case study",
+    "observation": "The award page documents KPR with a large preview and a short project description. It provides provenance alongside the separate live KPR capture.",
+    "captureNote": "Live capture of the award case page. The actual motion reference is the KPR live-site entry, number 31."
+  },
+  "29-awwwards-lusion": {
+    "kind": "Award case study",
+    "observation": "The award page identifies Lusion v3 and presents its site preview. It is a provenance reference for a coherent spatial design system.",
+    "captureNote": "Live capture of the award case page. The current Lusion site differs from the archived award version; the two should not be conflated."
+  },
+  "30-lusion": {
+    "kind": "Spatial studio story",
+    "observation": "The studio places sculptural 3D forms in a clean framed interface. Scale and depth establish a continuous spatial world around the content.",
+    "captureNote": "Live browser capture after an extended load. The current site is not necessarily the 2023 Lusion v3 award version."
+  },
+  "31-kpr": {
+    "kind": "Immersive story",
+    "observation": "A bold typographic opening gives way to a framed story world and an array of characters. Large visual fields create a sense of entering a continuous world.",
+    "captureNote": "Live scroll excerpt. Some content transitions are deliberately theatrical; keep only the continuity principle for this restrained research story."
+  },
+  "32-codrops-flip": {
+    "kind": "Motion demo \u00b7 source replay",
+    "observation": "The same set of images switches between grid, focal, and stacked layouts within pinned sections. It directly illustrates shared-element layout continuity.",
+    "captureNote": "The live demo returned a Cloudflare challenge. Captured official ScrollBasedLayoutAnimations GitHub source locally, unmodified. The source uses ScrollTrigger with Flip."
+  }
+}

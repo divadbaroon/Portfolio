@@ -1,0 +1,44 @@
+{
+  "id": "11-vercel",
+  "title": "Vercel · Platform",
+  "url": "https://vercel.com/",
+  "tags": [
+    "data",
+    "product-demo",
+    "minimal"
+  ],
+  "borrow": "Borrow the precise monochrome grid and tiny operational labels, not decorative gradients.",
+  "observedAt": "2026-12-07T06:14:11.671Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Agentic Infrastructure - Vercel",
+    "url": "https://vercel.com/",
+    "headings": [
+      "Agentic Infrastructure",
+      "Build agents on infrastructure that thinks like them",
+      "Ship apps that scale from zero to millions instantly",
+      "Host platforms that serve every customer",
+      "Recently shipped",
+      "Built by you, or your agents",
+      "Agent Stack",
+      "Core Platform",
+      "Security",
+      "Tools",
+      "Frameworks",
+      "SDKs",
+      "Build",
+      "Learn",
+      "Explore",
+      "Company"
+    ],
+    "text": "Skip to content\nProducts\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up\nDrop to deploy\nLoading\nAgentic Infrastructure\nDeploy now\nTalk to sales\nFor coding agents to deploy in their native language, with Vercel's API, CLI, MCP, and Skills.\nTo ship apps and agents in Sandboxed VMs, with durable backends, powered by 400+ models.\nAutomated by agents who autonomously investigate errors, plan fixes, and open PRs.\nBuild agents on infrastructure that thinks like them\n\nNotion powers millions of agent conversations daily on Vercel.\n\nFeatures\nDurable Orchestration\nSandboxed Environments\nAI Model Gateway\nFluid Compute\nShip apps that scale from zero to millions instantly\n\nZapier serves over 100 million monthly website visits on Vercel.\n\nFeatures\nGlobal Delivery\nDeployment Environments\nServerless Functions\nWeb Application Firewall",
+    "height": 5127,
+    "canvas": 1,
+    "videos": 0,
+    "screenshot": "captures/11-vercel.jpg",
+    "detail": "captures/11-vercel-detail.jpg",
+    "clip": "clips/11-vercel.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

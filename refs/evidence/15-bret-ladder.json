@@ -1,0 +1,30 @@
+{
+  "id": "15-bret-ladder",
+  "title": "Bret Victor · Ladder of Abstraction",
+  "url": "https://worrydream.com/LadderOfAbstraction/",
+  "tags": [
+    "data",
+    "interaction",
+    "annotation"
+  ],
+  "borrow": "Carry the same concrete session upward through successive levels of abstraction.",
+  "observedAt": "2026-12-07T06:14:33.377Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Up and Down the Ladder of Abstraction",
+    "url": "https://worrydream.com/LadderOfAbstraction/",
+    "headings": [
+      "Up and Down the Ladder of Abstraction",
+      "A Systematic Approach to Interactive Visualization"
+    ],
+    "text": "use arrow keys\n\n\"In science, if you know what you are doing, you should not be doing it. In engineering, if you do not know what you are doing, you should not be doing it. Of course, you seldom, if ever, see either pure state.\"\n\n—Richard Hamming, The Art of Doing Science and Engineering\n\nHow can we design systems when we don't know what we're doing?\n\nThe most exciting engineering challenges lie on the boundary of theory and the unknown. Not so unknown that they're hopeless, but without enough theory to predict the results of our decisions. Systems at this boundary often rely on emergent behavior — high-level effects that arise indirectly from low-level interactions.\n\nWhen designing at this boundary, the challenge lies not in constructing the system, but in understanding it. In the absence of theory, we must develop an intuition to guide our decisions. The design process is thus one of exploration and discovery.\n\nHow do we explore? If you move to a new city, you might learn the territory by walking around. Or you might peruse a map. But far more effective than either is both together — a street-level experience with higher-level guidance.\n\nLikewise, the most powerful way to gain ins",
+    "height": 15016,
+    "canvas": 44,
+    "videos": 0,
+    "screenshot": "captures/15-bret-ladder.jpg",
+    "detail": "captures/15-bret-ladder-detail.jpg",
+    "clip": "clips/15-bret-ladder.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

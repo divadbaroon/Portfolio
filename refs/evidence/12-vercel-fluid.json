@@ -1,0 +1,44 @@
+{
+  "id": "12-vercel-fluid",
+  "title": "Vercel · Fluid compute",
+  "url": "https://vercel.com/fluid",
+  "tags": [
+    "data",
+    "timeline",
+    "annotation"
+  ],
+  "borrow": "Explain a process through a compact diagram whose units remain identifiable.",
+  "observedAt": "2026-12-07T06:14:12.032Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Fluid Compute - Vercel",
+    "url": "https://vercel.com/fluid",
+    "headings": [
+      "The power of servers, in serverless form",
+      "Pay for compute, not idle time",
+      "Bridging servers and serverless",
+      "Fluid compute for dynamic web applications",
+      "Experience fluid",
+      "Agent Stack",
+      "Core Platform",
+      "Security",
+      "Tools",
+      "Frameworks",
+      "SDKs",
+      "Build",
+      "Learn",
+      "Explore",
+      "Company",
+      "Legal & Trust"
+    ],
+    "text": "Skip to content\nProducts\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up\nThe power of servers, in serverless form\nFluid compute combines the efficiency of servers and the flexibility of serverless, enabling real-time, dynamic workloads like APIs, streaming, and AI.\nEnable Fluid\nRequest demo\nPay for compute, not idle time\n\nFluid runs many requests on a single instance. Billing is based on CPU usage.\n\nTraditional serverless wastes idle time. Provisioned instances can sit idle between requests.\n\nFluid runs invocations concurrently. Overall cloud resources provisioned are dramatically reduced while invocations are kept alive in-memory.\n\nCPU that’s charged when active, not idle. No more paying for I/O wait times, network latency, and API calls.\n\n“By leveraging in-function concurrency, we were able to share compute resources between invocations, cutting costs by over 50% with zero code changes.”\nLead Fullstack developer\nClaude\nGPT\nGemini\nGrok\nDeepseek\nAI workloads. Run tasks with reduced latency and higher concurrency, delivering faster, scalable results for all users, regardless of the workload size.\nPOST\n/api/auth/login\nGET\n/api/inventory\nPOST\n/api/checkout\nGET\n/api/transactions",
+    "height": 5398,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/12-vercel-fluid.jpg",
+    "detail": "captures/12-vercel-fluid-detail.jpg",
+    "clip": "clips/12-vercel-fluid.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

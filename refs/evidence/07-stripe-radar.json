@@ -1,0 +1,39 @@
+{
+  "id": "07-stripe-radar",
+  "title": "Stripe · Radar",
+  "url": "https://stripe.com/radar",
+  "tags": [
+    "data",
+    "annotation",
+    "product-demo"
+  ],
+  "borrow": "Tie a risk indicator to a concrete transaction and a human review action.",
+  "observedAt": "2026-12-07T06:13:50.768Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Stripe Radar | AI-powered Fraud Detection Solution",
+    "url": "https://stripe.com/radar",
+    "headings": [
+      "Stop fraud without stopping growth.",
+      "Fraud isn’t limited to checkout—it shows up at every part of the customer journey",
+      "Radar protects all stages of the lifecycle",
+      "Get protection across all major fraud types.",
+      "Radar catches fraud others can’t.",
+      "Bring Radar’s intelligence to your existing stack.",
+      "Reduce risk for complex business models.",
+      "Radar protects across every industry",
+      "Use Radar with other Stripe products",
+      "Frequently asked questions",
+      "More resources"
+    ],
+    "text": "Products\nSolutions\nDevelopers\nResources\nPricing\nSign in\nContact sales\nRadar\nOverview\nTransaction fraud\nAccount fraud\nCustomer abuse\nPricing\nDocs\nStop fraud without stopping growth.\n\nStripe Radar protects your revenue with AI powered by Stripe’s global network.\n\nStart now\nContact sales\nValidate business name\nAssess risk level\nCheck for suspicious website\nCheck for business EIN\nSCANNING...\nBUSINESS NAME VALIDATED\nTHREAT LEVEL: LOW\nWEBSITE: SUSPICIOUS\nEIN: VERIFIED\nFRAUD NOT DETECTED\nBUILDING BUSINESS PROFILE...\nBUSINESS NAME VALIDATED\n0%\nBusiness name\nRoastery\nRisk score\nLow\n0\n/100\nSignal\nVerified business identity\nIdentity match\nMatch found\nRisk of fraud\nLow\nCreate a business account\nJoin millions of small businesses selling on Cartsy.\nBusiness name\nAcme company\nRoastery\nBusiness email\njohn@example.com\nroastery-coffee@example.com\nBusiness website\nwww.companyname.com\nwww.roasterycoffee.com\nTax ID / EIN\n32-•••••••\n47-•••••••••\nJoin Cartsy\nWelcome to Cartsy, Roastery!\nYour account is live. Set up your store and start reaching customers.\nStart selling\nCard testing\nTransaction fraud\nBot abuse\nSCANNING...\nCARD VELOCITY: SUSPICIOUS\nTRANSACTION PATTERNS: UNUSUAL\nBOT ACTIVITY: NONE\nFRAUD DET",
+    "height": 10064,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/07-stripe-radar.jpg",
+    "detail": "captures/07-stripe-radar-detail.jpg",
+    "clip": "clips/07-stripe-radar.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

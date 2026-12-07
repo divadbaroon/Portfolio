@@ -1,0 +1,44 @@
+{
+  "id": "03-apple-vision",
+  "title": "Apple · Vision Pro",
+  "url": "https://www.apple.com/apple-vision-pro/",
+  "tags": [
+    "depth",
+    "camera",
+    "reveal"
+  ],
+  "borrow": "Move from the whole system into its parts while retaining the same focal object.",
+  "observedAt": "2026-12-07T06:17:34.651Z",
+  "capture": {
+    "status": 200,
+    "error": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot",
+    "title": "Apple Vision Pro - Apple",
+    "url": "https://www.apple.com/apple-vision-pro/",
+    "headings": [
+      "Shop",
+      "Quick Links",
+      "Shop Special Stores",
+      "Explore Mac",
+      "Shop Mac",
+      "More from Mac",
+      "Explore iPad",
+      "Shop iPad",
+      "More from iPad",
+      "Explore iPhone",
+      "Shop iPhone",
+      "More from iPhone",
+      "Explore Watch",
+      "Shop Watch",
+      "More from Watch",
+      "Explore Vision"
+    ],
+    "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntertainment\nAccessories\nSupport\n0\n+\nApple Vision Pro\nOverview\nTech Specs\nvisionOS\nBook a demo\nBuy\nApple Vision Pro\nApple Vision Pro\nNew powerful M5 chip and comfortable Dual Knit Band.\nBook a demo\nBuy\nApple Vision Pro seamlessly\nblends digital content with\nyour physical space.\nSo you can work, watch, relive\nmemories, and connect in ways\nnever before possible.\nThe era of spatial computing is here.\n\nStream Wolfs on Apple TV with a subscription\n\nPlayStation VR2 Sense controller sold separately.\n\nTake a closer look.\n\nApple Vision Pro is the result of decades of high‑performance, mobile, and wearable device innovation. Its advanced technology and elegant form deliver an amazing experience every time you put it on.\n\nThe new Dual Knit Band combines soft, breathable straps with a counterbalanced design, so you can stay immersed in your favorite spatial experiences longer.\n\nThe dual-function Fit Dial lets you easily adjust the band’s upper and lower straps independently for a comfortable, personalized fit.\n\nThe Light Seal magnetically attaches to the aluminum alloy frame and gently flexes to conform to your face, delivering a precise f",
+    "height": 29338,
+    "canvas": 0,
+    "videos": 26,
+    "screenshot": "captures/03-apple-vision.jpg",
+    "detail": "captures/03-apple-vision-detail.jpg",
+    "clip": "clips/03-apple-vision.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

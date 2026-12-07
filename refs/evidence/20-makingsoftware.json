@@ -1,0 +1,29 @@
+{
+  "id": "20-makingsoftware",
+  "title": "Making Software · Visual explanations",
+  "url": "https://www.makingsoftware.com/",
+  "tags": [
+    "annotation",
+    "data",
+    "minimal"
+  ],
+  "borrow": "Use technical diagrams with approachable captions and enough room to inspect them.",
+  "observedAt": "2026-12-07T06:14:54.046Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "Making Software",
+    "url": "https://www.makingsoftware.com/",
+    "headings": [
+      "Making Software"
+    ],
+    "text": "MAKING SOFTWARE\nMaking Software\n\nA reference manual for people who design and build software.\n\n\nWritten and illustrated by Dan Hollick.\n\n░\nFIG_001\n[ 3.5\" FLOPPY DISK ]\n © 1986\n\nHave you ever wondered how a touch screen knows you are touching it? Well, it has these layers of transparent metal electrodes embedded in the display. When your finger gets close to the screen it causes a disturbance in the magnetic field that the electrodes sense.\n\nFIG_002\n\nBecause the electrodes are laid out on a grid, they can report back the x and y co-ordinates of the disturbance to the operating system. Pretty neat.\n\nOr maybe you’ve wondered why we call it a Gaussian blur? When we blur an image, we look at all the neighbouring pixels and multiply them by a matrix of weights called a kernel.\n\nFIG_003\n\nThe most common type of kernel has a gaussian distribution, meaning it gets stronger towards the middle and weaker at the edges. This produces a more realistic blur without being too computationally expensive.\n\nMaybe you’ve always wanted to know how the pen tool works in Figma and what those handles actually do when you move them.\n\nt = 0.46\nFIG_004\n\nThey control the points on a bezier curve which is a coo",
+    "height": 7050,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/20-makingsoftware.jpg",
+    "detail": "captures/20-makingsoftware-detail.jpg",
+    "clip": "clips/20-makingsoftware.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

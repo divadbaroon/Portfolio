@@ -1,0 +1,35 @@
+{
+  "id": "21-codrops-shape",
+  "title": "Codrops · On-scroll Shape Morph",
+  "url": "https://tympanus.net/Development/OnScrollShapeMorph/",
+  "tags": [
+    "mask",
+    "morph",
+    "scroll"
+  ],
+  "borrow": "Use a stable image anchor while its boundary changes; translate the idea to event tiles.",
+  "captureUrl": "http://127.0.0.1:8777/shape/",
+  "sourceRepository": "https://github.com/codrops/OnScrollShapeMorph",
+  "wait": 4000,
+  "travel": 4200,
+  "observedAt": "2026-12-07T06:17:01.792Z",
+  "capture": {
+    "status": 200,
+    "error": null,
+    "title": "On-Scroll Shape Morph | Codrops",
+    "url": "http://127.0.0.1:8777/shape/",
+    "headings": [
+      "On-Scroll Shape Morph",
+      "Xtynct",
+      "More you might like"
+    ],
+    "text": "On-Scroll Shape Morph\nBack to the article\nPrevious demo\nXTYNCT\nScroll moderately for a better animation experience.\n\nOBEY THE SILENCE\nREBEL IN SHADOWS\n\nFROM THRONES TO CHAINS\nSURRENDER OF SOVEREIGNTY\n\nYOU MAKE ME DREAM\nYOUR DREAMS\nDo you ever dream of a dream so real it makes you question reality? What is reality? Do you question it? Turn off the light switch. Does it turn off? Question right now: is it a dream? You always wake up once you realize it's a dream. So, don't wake up. Realize it's a dream. That's how you enter the real world.\n\nYOUR WILLINGNESS IS\nCOLLECTIVE TRIUMPH\n\nCONTROLLING MY FEELINGS\nFOR TOO LONG\n\nYOU WERE NEVER TRULY LOVED\nYOU HAVE ONLY BEEN BETRAYED\n\nMore you might like\n\nOn-Scroll Column & Row Animations\n\nOn-Scroll Perspective Grid Animations\n\nOn-Scroll SVG Filter Effect\n\nMade by @codrops",
+    "height": 9629,
+    "canvas": 0,
+    "videos": 0,
+    "screenshot": "captures/21-codrops-shape.jpg",
+    "detail": "captures/21-codrops-shape-detail.jpg",
+    "clip": "clips/21-codrops-shape.mp4",
+    "clipMethod": "8-second browser viewport capture, smooth scroll up to 6,200 px; 960 × 600; H.264. Includes a final hold."
+  }
+}

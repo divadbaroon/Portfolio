@@ -1,0 +1,32 @@
+[
+  {
+    "directory": "shape",
+    "source": "https://github.com/codrops/OnScrollShapeMorph",
+    "commit": "feec0a5d32d646b798456d2bf782267ed896b7eb",
+    "modifications": "none"
+  },
+  {
+    "directory": "grid",
+    "source": "https://github.com/codrops/ScrollAnimationsGrid",
+    "commit": "21f75c6e3b9361ddf70af5275c718a0e0ecd6cb6",
+    "modifications": "none"
+  },
+  {
+    "directory": "imagegrid",
+    "source": "https://github.com/codrops/ImageToGridTransition",
+    "commit": "8717fcf6322b9f6341655cbf08533e6ba3e44f01",
+    "modifications": "none"
+  },
+  {
+    "directory": "formations",
+    "source": "https://github.com/codrops/OnScrollLayoutFormations",
+    "commit": "68910ecf85275bdd7e4d0e47013ba4bf9ec94bde",
+    "modifications": "none"
+  },
+  {
+    "directory": "flip",
+    "source": "https://github.com/codrops/ScrollBasedLayoutAnimations",
+    "commit": "729029a0f2c31e7c39e15d5c6433a0f4f2bac498",
+    "modifications": "none"
+  }
+]
