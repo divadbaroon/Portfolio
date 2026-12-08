@@ -1,0 +1,647 @@
+{
+  "source": "Verified synthetic spring export; participant.test=true",
+  "sourceSequences": [
+    2315,
+    2626
+  ],
+  "inventoryCommit": "894ccf53e41eb5dc8a8efa0861b7bfd51db9809f",
+  "files": [
+    {
+      "path": "dataset/behavioral_sequences/deployment_1_segments.csv",
+      "size": 216281,
+      "family": "Behavioral sequences",
+      "description": "D1: one row per classified behavioral segment, with state, subtype and boundaries.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. The illustrated boundary follows E05 \u2192 E06; it is not a validated classifier output.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "segment_index": 0,
+        "behavioral_state": "seekingHelp",
+        "thinking_subtype": null,
+        "start_time_ms": 1796533179047,
+        "end_time_ms": 1796533181516,
+        "duration_s": 2.469
+      },
+      "schema": [
+        "student_id",
+        "segment_index",
+        "behavioral_state",
+        "thinking_subtype",
+        "start_time_ms",
+        "end_time_ms",
+        "duration_s"
+      ]
+    },
+    {
+      "path": "dataset/behavioral_sequences/deployment_2_segments.csv",
+      "size": 169757,
+      "family": "Behavioral sequences",
+      "description": "D2: one row per classified behavioral segment, with state, subtype and boundaries.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. The illustrated boundary follows E05 \u2192 E06; it is not a validated classifier output.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "segment_index": 0,
+        "behavioral_state": "seekingHelp",
+        "thinking_subtype": null,
+        "start_time_ms": 1796533179047,
+        "end_time_ms": 1796533181516,
+        "duration_s": 2.469
+      },
+      "schema": [
+        "student_id",
+        "segment_index",
+        "behavioral_state",
+        "thinking_subtype",
+        "start_time_ms",
+        "end_time_ms",
+        "duration_s"
+      ]
+    },
+    {
+      "path": "dataset/behavioral_sequences/deployment_3_segments.csv",
+      "size": 90554,
+      "family": "Behavioral sequences",
+      "description": "D3: one row per classified behavioral segment, with state, subtype and boundaries.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. The illustrated boundary follows E05 \u2192 E06; it is not a validated classifier output.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "segment_index": 0,
+        "behavioral_state": "seekingHelp",
+        "thinking_subtype": null,
+        "start_time_ms": 1796533179047,
+        "end_time_ms": 1796533181516,
+        "duration_s": 2.469
+      },
+      "schema": [
+        "student_id",
+        "segment_index",
+        "behavioral_state",
+        "thinking_subtype",
+        "start_time_ms",
+        "end_time_ms",
+        "duration_s"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/query_level/deployment_1_queries.csv",
+      "size": 74036,
+      "family": "Query-level metrics",
+      "description": "D1: per-query features describing activity around a help-seeking moment.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected fields only. This illustration covers the excerpt, not the complete synthetic session.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "total_queries": 1,
+        "is_first_query": true,
+        "time_since_session_start_s": 19.793,
+        "query_length_chars": 34,
+        "ai_response_length_chars": 431
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "total_queries",
+        "is_first_query",
+        "time_since_session_start_s",
+        "time_since_last_query_s",
+        "pre_duration_s",
+        "pre_code_edits",
+        "pre_code_edit_rate",
+        "pre_chars_inserted",
+        "pre_chars_deleted",
+        "pre_code_deletes",
+        "pre_net_code_growth",
+        "pre_delete_type_ratio",
+        "pre_terminal_runs",
+        "pre_terminal_errors",
+        "pre_max_consecutive_errors",
+        "pre_mean_time_between_runs_s",
+        "pre_error_self_fix",
+        "pre_error_ai_fix",
+        "pre_error_reading_time_s",
+        "pre_error_to_edit_s",
+        "pre_failed_test_count",
+        "pre_failed_test_self_fix",
+        "pre_failed_test_ai_fix",
+        "pre_failed_test_to_edit_s",
+        "pre_longest_idle_s",
+        "thinking_time_s",
+        "pre_tab_switches",
+        "pre_tab_hidden_time_s",
+        "pre_response_reading_time_s",
+        "pre_chat_to_code_latency_s",
+        "pre_time_in_editor_s",
+        "pre_time_in_terminal_s",
+        "pre_time_in_chat_s",
+        "pre_time_in_task_s",
+        "pre_time_in_tests_s",
+        "implementing_time_s",
+        "debugging_time_s",
+        "testing_time_s",
+        "seeking_help_time_s",
+        "thinking_task_s",
+        "thinking_llm_s",
+        "thinking_error_s",
+        "thinking_code_s",
+        "query_length_chars",
+        "ai_response_length_chars",
+        "test_passed_at_query",
+        "test_total_at_query",
+        "task_completed",
+        "final_test_passed",
+        "final_test_total",
+        "session_duration_s"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/query_level/deployment_2_queries.csv",
+      "size": 96212,
+      "family": "Query-level metrics",
+      "description": "D2: per-query features describing activity around a help-seeking moment.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected fields only. This illustration covers the excerpt, not the complete synthetic session.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "total_queries": 1,
+        "is_first_query": true,
+        "time_since_session_start_s": 19.793,
+        "query_length_chars": 34,
+        "ai_response_length_chars": 431
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "total_queries",
+        "is_first_query",
+        "time_since_session_start_s",
+        "time_since_last_query_s",
+        "pre_duration_s",
+        "pre_code_edits",
+        "pre_code_edit_rate",
+        "pre_chars_inserted",
+        "pre_chars_deleted",
+        "pre_code_deletes",
+        "pre_net_code_growth",
+        "pre_delete_type_ratio",
+        "pre_terminal_runs",
+        "pre_terminal_errors",
+        "pre_max_consecutive_errors",
+        "pre_mean_time_between_runs_s",
+        "pre_error_self_fix",
+        "pre_error_ai_fix",
+        "pre_error_reading_time_s",
+        "pre_error_to_edit_s",
+        "pre_failed_test_count",
+        "pre_failed_test_self_fix",
+        "pre_failed_test_ai_fix",
+        "pre_failed_test_to_edit_s",
+        "pre_longest_idle_s",
+        "thinking_time_s",
+        "pre_tab_switches",
+        "pre_tab_hidden_time_s",
+        "pre_response_reading_time_s",
+        "pre_chat_to_code_latency_s",
+        "pre_time_in_editor_s",
+        "pre_time_in_terminal_s",
+        "pre_time_in_chat_s",
+        "pre_time_in_task_s",
+        "pre_time_in_tests_s",
+        "implementing_time_s",
+        "debugging_time_s",
+        "testing_time_s",
+        "seeking_help_time_s",
+        "thinking_task_s",
+        "thinking_llm_s",
+        "thinking_error_s",
+        "thinking_code_s",
+        "query_length_chars",
+        "ai_response_length_chars",
+        "test_passed_at_query",
+        "test_total_at_query",
+        "task_completed",
+        "final_test_passed",
+        "final_test_total",
+        "session_duration_s"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/query_level/deployment_3_queries.csv",
+      "size": 50750,
+      "family": "Query-level metrics",
+      "description": "D3: per-query features describing activity around a help-seeking moment.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected fields only. This illustration covers the excerpt, not the complete synthetic session. D3 includes additional post-response columns; its schema differs from D1/D2.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "total_queries": 1,
+        "is_first_query": true,
+        "time_since_session_start_s": 19.793,
+        "query_length_chars": 34,
+        "ai_response_length_chars": 431
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "total_queries",
+        "is_first_query",
+        "time_since_session_start_s",
+        "time_since_last_query_s",
+        "pre_duration_s",
+        "pre_code_edits",
+        "pre_code_edit_rate",
+        "pre_chars_inserted",
+        "pre_chars_deleted",
+        "pre_code_deletes",
+        "pre_net_code_growth",
+        "pre_delete_type_ratio",
+        "pre_terminal_runs",
+        "pre_terminal_errors",
+        "pre_max_consecutive_errors",
+        "pre_mean_time_between_runs_s",
+        "pre_error_self_fix",
+        "pre_error_ai_fix",
+        "pre_error_reading_time_s",
+        "pre_error_to_edit_s",
+        "pre_failed_test_count",
+        "pre_failed_test_self_fix",
+        "pre_failed_test_ai_fix",
+        "pre_failed_test_to_edit_s",
+        "pre_longest_idle_s",
+        "thinking_time_s",
+        "pre_tab_switches",
+        "pre_tab_hidden_time_s",
+        "pre_response_reading_time_s",
+        "pre_chat_to_code_latency_s",
+        "pre_time_in_editor_s",
+        "pre_time_in_terminal_s",
+        "pre_time_in_chat_s",
+        "pre_time_in_task_s",
+        "pre_time_in_tests_s",
+        "implementing_time_s",
+        "debugging_time_s",
+        "testing_time_s",
+        "seeking_help_time_s",
+        "thinking_task_s",
+        "thinking_llm_s",
+        "thinking_error_s",
+        "thinking_code_s",
+        "query_length_chars",
+        "ai_response_length_chars",
+        "test_passed_at_query",
+        "test_total_at_query",
+        "post_response_implementing_s",
+        "post_response_debugging_s",
+        "post_response_thinking_s",
+        "post_response_seeking_help_s",
+        "post_response_testing_s",
+        "post_thinking_task_s",
+        "post_thinking_llm_s",
+        "post_thinking_error_s",
+        "post_thinking_code_s",
+        "post_code_edits",
+        "post_code_edit_rate",
+        "post_terminal_runs",
+        "post_terminal_errors",
+        "post_error_self_fix",
+        "task_completed",
+        "final_test_passed",
+        "final_test_total",
+        "session_duration_s",
+        "label_query_no_effort"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/window_level/deployment_1_windows.csv",
+      "size": 3997288,
+      "family": "Window-level metrics",
+      "description": "D1: time-window features, behavioral proportions and benchmark labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected observed counts for a 30s excerpt; no inferred state or future label is fabricated.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "window_start_s": 0,
+        "window_end_s": 30,
+        "query_count": 1,
+        "test_results": 0,
+        "query_count_so_far": 1
+      },
+      "schema": [
+        "student_id",
+        "window_start_s",
+        "window_end_s",
+        "code_events",
+        "terminal_runs",
+        "terminal_errors",
+        "test_results",
+        "query_count",
+        "event_density",
+        "longest_idle_s",
+        "thinking_time_s",
+        "cum_code_rate",
+        "cum_query_rate",
+        "query_count_so_far",
+        "time_since_session_start_s",
+        "net_code_growth",
+        "delete_ratio",
+        "time_since_last_query_s",
+        "error_self_fix",
+        "prior_no_effort_rate",
+        "current_state",
+        "prev_state",
+        "segments_in_window",
+        "pct_thinking",
+        "pct_implementing",
+        "pct_debugging",
+        "pct_seekingHelp",
+        "pct_testing",
+        "label_next_state",
+        "label_next_thinking_subtype",
+        "label_next_3_states",
+        "label_next_5_states",
+        "label_error_imminence_5s",
+        "label_error_imminence_10s",
+        "label_error_imminence_15s",
+        "label_error_imminence_30s",
+        "label_error_imminence_45s",
+        "label_error_imminence_60s",
+        "label_query_imminence_5s",
+        "label_query_imminence_10s",
+        "label_query_imminence_15s",
+        "label_query_imminence_30s",
+        "label_query_imminence_45s",
+        "label_query_imminence_60s",
+        "label_time_to_next_query_s",
+        "label_next_query_type"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/window_level/deployment_2_windows.csv",
+      "size": 3336842,
+      "family": "Window-level metrics",
+      "description": "D2: time-window features, behavioral proportions and benchmark labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected observed counts for a 30s excerpt; no inferred state or future label is fabricated.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "window_start_s": 0,
+        "window_end_s": 30,
+        "query_count": 1,
+        "test_results": 0,
+        "query_count_so_far": 1
+      },
+      "schema": [
+        "student_id",
+        "window_start_s",
+        "window_end_s",
+        "code_events",
+        "terminal_runs",
+        "terminal_errors",
+        "test_results",
+        "query_count",
+        "event_density",
+        "longest_idle_s",
+        "thinking_time_s",
+        "cum_code_rate",
+        "cum_query_rate",
+        "query_count_so_far",
+        "time_since_session_start_s",
+        "net_code_growth",
+        "delete_ratio",
+        "time_since_last_query_s",
+        "error_self_fix",
+        "prior_no_effort_rate",
+        "current_state",
+        "prev_state",
+        "segments_in_window",
+        "pct_thinking",
+        "pct_implementing",
+        "pct_debugging",
+        "pct_seekingHelp",
+        "pct_testing",
+        "label_next_state",
+        "label_next_thinking_subtype",
+        "label_next_3_states",
+        "label_next_5_states",
+        "label_error_imminence_5s",
+        "label_error_imminence_10s",
+        "label_error_imminence_15s",
+        "label_error_imminence_30s",
+        "label_error_imminence_45s",
+        "label_error_imminence_60s",
+        "label_query_imminence_5s",
+        "label_query_imminence_10s",
+        "label_query_imminence_15s",
+        "label_query_imminence_30s",
+        "label_query_imminence_45s",
+        "label_query_imminence_60s",
+        "label_time_to_next_query_s",
+        "label_next_query_type"
+      ]
+    },
+    {
+      "path": "dataset/observable_metrics/window_level/deployment_3_windows.csv",
+      "size": 1404502,
+      "family": "Window-level metrics",
+      "description": "D3: time-window features, behavioral proportions and benchmark labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Selected observed counts for a 30s excerpt; no inferred state or future label is fabricated. D3 has a different set of label columns.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "window_start_s": 0,
+        "window_end_s": 30,
+        "query_count": 1,
+        "test_results": 0,
+        "query_count_so_far": 1
+      },
+      "schema": [
+        "student_id",
+        "window_start_s",
+        "window_end_s",
+        "code_events",
+        "terminal_runs",
+        "terminal_errors",
+        "test_results",
+        "query_count",
+        "event_density",
+        "longest_idle_s",
+        "thinking_time_s",
+        "cum_code_rate",
+        "cum_query_rate",
+        "query_count_so_far",
+        "time_since_session_start_s",
+        "net_code_growth",
+        "delete_ratio",
+        "time_since_last_query_s",
+        "error_self_fix",
+        "prior_no_effort_rate",
+        "current_state",
+        "prev_state",
+        "segments_in_window",
+        "pct_thinking",
+        "pct_implementing",
+        "pct_debugging",
+        "pct_seekingHelp",
+        "pct_testing",
+        "label_query_imminence_5s",
+        "label_query_imminence_10s",
+        "label_query_imminence_15s",
+        "label_query_imminence_30s",
+        "label_query_imminence_45s",
+        "label_query_imminence_60s",
+        "label_time_to_next_query_s",
+        "label_next_query_no_effort",
+        "label_query_productive",
+        "label_progress",
+        "label_error_imminence_15s",
+        "label_error_imminence_30s",
+        "label_error_imminence_60s",
+        "label_next_state",
+        "label_next_thinking_subtype",
+        "label_next_3_states",
+        "label_next_5_states"
+      ]
+    },
+    {
+      "path": "dataset/query_labels/deployment_1_labels.csv",
+      "size": 7321,
+      "family": "Query labels",
+      "description": "D1: query-indexed guided/dependent help-seeking labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Null is intentional: this synthetic question has not received a validated guided/dependent label.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "query_type": null
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "query_type"
+      ]
+    },
+    {
+      "path": "dataset/query_labels/deployment_2_labels.csv",
+      "size": 9273,
+      "family": "Query labels",
+      "description": "D2: query-indexed guided/dependent help-seeking labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Null is intentional: this synthetic question has not received a validated guided/dependent label.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "query_type": null
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "query_type"
+      ]
+    },
+    {
+      "path": "dataset/query_labels/deployment_3_labels.csv",
+      "size": 3138,
+      "family": "Query labels",
+      "description": "D3: query-indexed guided/dependent help-seeking labels.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. Null is intentional: this synthetic question has not received a validated guided/dependent label. D3 labels are model-generated and unvalidated.",
+      "example": {
+        "student_id": "SYNTHETIC-S01",
+        "query_index": 0,
+        "query_type": null
+      },
+      "schema": [
+        "student_id",
+        "query_index",
+        "query_type"
+      ]
+    },
+    {
+      "path": "dataset/raw_telemetry/deployment_1.json",
+      "size": 65491769,
+      "family": "Raw telemetry",
+      "description": "D1: timestamped IDE events, including code and AI interactions.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment.",
+      "example": {
+        "SYNTHETIC-S01": {
+          "student_name": "SYNTHETIC-S01",
+          "events": [
+            {
+              "timestamp": 1796533179047,
+              "type": "CHAT_QUERY",
+              "payload": {
+                "text": "What does a Trio nursery wait for?",
+                "length": 34
+              }
+            }
+          ]
+        }
+      },
+      "schema": null
+    },
+    {
+      "path": "dataset/raw_telemetry/deployment_2.json",
+      "size": 53034526,
+      "family": "Raw telemetry",
+      "description": "D2: timestamped IDE events, including code and AI interactions.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment.",
+      "example": {
+        "SYNTHETIC-S01": {
+          "student_name": "SYNTHETIC-S01",
+          "events": [
+            {
+              "timestamp": 1796533179047,
+              "type": "CHAT_QUERY",
+              "payload": {
+                "text": "What does a Trio nursery wait for?",
+                "length": 34
+              }
+            }
+          ]
+        }
+      },
+      "schema": null
+    },
+    {
+      "path": "dataset/raw_telemetry/deployment_3_baseline.json",
+      "size": 27859922,
+      "family": "Raw telemetry",
+      "description": "D3: timestamped IDE events, including code and AI interactions.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment.",
+      "example": {
+        "SYNTHETIC-S01": {
+          "student_name": "SYNTHETIC-S01",
+          "events": [
+            {
+              "timestamp": 1796533179047,
+              "type": "CHAT_QUERY",
+              "payload": {
+                "text": "What does a Trio nursery wait for?",
+                "length": 34
+              }
+            }
+          ]
+        }
+      },
+      "schema": null
+    },
+    {
+      "path": "dataset/raw_telemetry/deployment_4_intervention.json",
+      "size": 53047605,
+      "family": "Raw telemetry",
+      "description": "D4: timestamped IDE events, including code and AI interactions.",
+      "note": "Synthetic schema illustration from the spring export. Not a row from this deployment. D4 uses a students wrapper; its analysis reads the export directly.",
+      "example": {
+        "students": [
+          {
+            "student_id": "SYNTHETIC-S01",
+            "name": "Synthetic learner",
+            "events": [
+              {
+                "timestamp": 1796533179047,
+                "type": "CHAT_QUERY",
+                "payload": {
+                  "text": "What does a Trio nursery wait for?",
+                  "length": 34
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "schema": null
+    }
+  ]
+}

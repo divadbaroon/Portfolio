@@ -1,0 +1,40 @@
+<div class="ide" aria-label="Spring study coding environment, with synthetic Homework 1 content">
+      <div class="ide-top"><strong>LEARNING TASK 1</strong><span>Concurrent execution</span><span class="ide-session">SYNTHETIC SESSION</span></div>
+      <div class="ide-grid">
+        <aside class="ide-rail" aria-hidden="true"><span>▤<small>DESC</small></span><span>◇<small>COSMO</small></span></aside>
+        <div class="ide-task">
+          <div class="task-copy"><div class="objectives"><p>WHAT THIS TASK IS PRACTISING</p><div><b>1</b> Make a program do several things at once</div><div><b>2</b> Wait for those things to finish before moving on</div><div><b>3</b> Start a job without waiting for its answer</div><div><b>4</b> Check what prints, and how long it takes</div></div>
+          <h2>Asynchronous Programming with Trio</h2><h3>Task 1: Concurrent Execution</h3><p class="setup">Trio is already installed. Press RUN to run your code; printed output appears in the OUTPUT tab.</p><p>Complete <code>timer</code> and <code>delayed_hello</code>. Start both in a nursery, then check the output.</p><div class="task-example"><code>async with trio.open_nursery() as nursery:<br>&nbsp; nursery.start_soon(timer)<br>&nbsp; nursery.start_soon(delayed_hello)</code></div></div>
+          <div class="cosmo"><div class="assistant-label">AI ASSISTANT · COSMO</div><div class="bubble question" data-source="chat">What does a Trio nursery wait for? <small>E05</small></div><div class="bubble answer">It waits for its child tasks to finish or be cancelled. <small>Response excerpt · E06</small></div><div class="composer">Ask Cosmo…<span>Send</span></div></div>
+        </div>
+        <div class="ide-editor"><div class="editor-title"><b>main.py</b><span>Python 3 · Trio</span></div><pre class="code" data-source="editor"><code><span class="ln">01</span> <em>import</em> trio
+<span class="ln">02</span>
+<span class="ln">03</span> <em>async def</em> <b>timer</b>():
+<span class="ln">04</span>     seconds = <i>1</i>
+<span class="ln">05</span>     <em>while</em> True:
+<span class="ln">06</span>         <em>await</em> trio.sleep(<i>1</i>)
+<span class="ln">07</span>         print(<i>f"{seconds}s"</i>)
+<span class="ln">08</span>         seconds += <i>1</i>
+<span class="ln">09</span>
+<span class="ln">10</span> <em>async def</em> <b>delayed_hello</b>():
+<span class="ln">11</span>     <em>await</em> trio.sleep(<i>2.1</i>)
+<span class="ln">12</span>     print(<i>"Hello, World!"</i>)
+<span class="ln">13</span>
+<span class="ln">14</span> <em>async def</em> <b>task1</b>():
+<span class="ln">15</span>     print(<i>"Starting..."</i>)
+<span class="ln">16</span>     <em>with</em> trio.move_on_after(<i>2.5</i>):
+<span class="ln">17</span>         <em>async with</em> trio.open_nursery() <em>as</em> nursery:
+<span class="ln">18</span>             nursery.start_soon(timer)
+<span class="ln">19</span>             nursery.start_soon(delayed_hello)
+<span class="ln">20</span>     print(<i>"Completed!"</i>)</code></pre>
+          <div class="console-tabs" role="tablist" aria-label="Coding environment console"><button role="tab" aria-selected="false" id="tab-tests" aria-controls="console-tests" data-tab="tests">TESTS</button><button role="tab" aria-selected="true" id="tab-output" aria-controls="console-output" data-tab="output">OUTPUT</button><button role="tab" aria-selected="false" id="tab-terminal" aria-controls="console-terminal" data-tab="terminal">TERMINAL</button><button class="run" id="run" aria-label="Replay the synthetic run">▶ RUN</button></div>
+          <div class="console" data-source="run"><pre id="console-output" role="tabpanel" aria-labelledby="tab-output">Starting…
+1s
+2s
+Hello, World!
+Completed!</pre><div id="console-tests" role="tabpanel" aria-labelledby="tab-tests" hidden><p>✓ Task 1 output <span>passed</span></p><p>✓ Timer output <span>passed</span></p><p>✓ Delayed hello <span>passed</span></p><p>✓ Task 1 timing <span>passed</span></p></div><pre id="console-terminal" role="tabpanel" aria-labelledby="tab-terminal" hidden>Trio is installed.
+/usercode $</pre><span class="run-meta" id="run-meta" aria-live="polite">Synthetic run · 2,598 ms · E10–E12</span></div>
+        </div>
+      </div>
+      <div class="ide-foot"><span>Homework 1 · Spring study environment</span><span>1 question · 1 run · 4 tests passed</span></div>
+    </div>
