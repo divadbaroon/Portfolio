@@ -10,3 +10,4 @@ build-film-review.cjs
 filmstrips/
 *-motion-review.jpg
 *.log
+linear/

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>One session, six views · David Barron</title>
+  <link rel="preload" href="/lab/fonts/inter.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/linear/style.css">
+  <script src="/linear/story.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#interface">Skip to the study</a>
+<header class="masthead"><a href="#interface" class="byline">David Barron <span>/ Research</span></a><nav aria-label="Scenes"><a href="#interface">Interface</a><a href="#how">How it works</a><a href="#telemetry">Telemetry</a><a href="#behaviors">Behaviors</a><a href="#signal">Signal</a></nav><span class="study-label">MOTION STUDY · A2</span></header>
+<div class="session-cursor" id="session-cursor" aria-hidden="true"><i></i><span>S01</span></div>
+<main>
+<section class="hero section" id="interface" aria-labelledby="hero-title">
+  <div class="hero-heading wrap">
+    <p class="eyebrow focus-in">PROCESS-BASED ASSESSMENT</p>
+    <h1 id="hero-title"><span class="focus-in">See how students learn</span><span class="focus-in line-two">while they code with AI.</span></h1>
+    <div class="hero-bottom focus-in"><p>A finished program shows what works.<br>The session shows how the student got there.</p><a class="quiet-link" href="#how">Follow one session <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <div class="ide-wrap wrap focus-in ui-focus">
+    <div class="ide" aria-label="Spring study coding environment, with synthetic Homework 1 content">
+      <div class="ide-top"><strong>LEARNING TASK 1</strong><span>Concurrent execution</span><span class="ide-session" data-anchor="interface">SYNTHETIC SESSION</span></div>
+      <div class="ide-grid">
+        <aside class="ide-rail" aria-hidden="true"><span>▤<small>DESC</small></span><span>◇<small>COSMO</small></span></aside>
+        <div class="ide-task">
+          <div class="task-copy"><div class="objectives"><p>WHAT THIS TASK IS PRACTISING</p><div><b>1</b> Make a program do several things at once</div><div><b>2</b> Wait for those things to finish before moving on</div><div><b>3</b> Start a job without waiting for its answer</div><div><b>4</b> Check what prints, and how long it takes</div></div>
+          <h2>Asynchronous Programming with Trio</h2><h3>Task 1: Concurrent Execution</h3><p class="setup">Trio is already installed. Press RUN to run your code; printed output appears in the OUTPUT tab.</p><p>Complete <code>timer</code> and <code>delayed_hello</code>. Start both in a nursery, then check the output.</p><div class="task-example"><code>async with trio.open_nursery() as nursery:<br>&nbsp; nursery.start_soon(timer)<br>&nbsp; nursery.start_soon(delayed_hello)</code></div></div>
+          <div class="cosmo"><div class="assistant-label">AI ASSISTANT · COSMO</div><div class="bubble question" data-source="chat">What does a Trio nursery wait for? <small>E05</small></div><div class="bubble answer">It waits for its child tasks to finish or be cancelled. <small>Response excerpt · E06</small></div><div class="composer">Ask Cosmo…<span>Send</span></div></div>
+        </div>
+        <div class="ide-editor"><div class="editor-title"><b>main.py</b><span>Python 3 · Trio</span></div><pre class="code" data-source="editor"><code><span class="ln">01</span> <em>import</em> trio
+<span class="ln">02</span>
+<span class="ln">03</span> <em>async def</em> <b>timer</b>():
+<span class="ln">04</span>     seconds = <i>1</i>
+<span class="ln">05</span>     <em>while</em> True:
+<span class="ln">06</span>         <em>await</em> trio.sleep(<i>1</i>)
+<span class="ln">07</span>         print(<i>f"{seconds}s"</i>)
+<span class="ln">08</span>         seconds += <i>1</i>
+<span class="ln">09</span>
+<span class="ln">10</span> <em>async def</em> <b>delayed_hello</b>():
+<span class="ln">11</span>     <em>await</em> trio.sleep(<i>2.1</i>)
+<span class="ln">12</span>     print(<i>"Hello, World!"</i>)
+<span class="ln">13</span>
+<span class="ln">14</span> <em>async def</em> <b>task1</b>():
+<span class="ln">15</span>     print(<i>"Starting..."</i>)
+<span class="ln">16</span>     <em>with</em> trio.move_on_after(<i>2.5</i>):
+<span class="ln">17</span>         <em>async with</em> trio.open_nursery() <em>as</em> nursery:
+<span class="ln">18</span>             nursery.start_soon(timer)
+<span class="ln">19</span>             nursery.start_soon(delayed_hello)
+<span class="ln">20</span>     print(<i>"Completed!"</i>)</code></pre>
+          <div class="console-tabs" role="tablist" aria-label="Coding environment console"><button role="tab" aria-selected="false" id="tab-tests" aria-controls="console-tests" data-tab="tests">TESTS</button><button role="tab" aria-selected="true" id="tab-output" aria-controls="console-output" data-tab="output">OUTPUT</button><button role="tab" aria-selected="false" id="tab-terminal" aria-controls="console-terminal" data-tab="terminal">TERMINAL</button><button class="run" id="run" aria-label="Replay the synthetic run">▶ RUN</button></div>
+          <div class="console" data-source="run"><pre id="console-output" role="tabpanel" aria-labelledby="tab-output">Starting…
+1s
+2s
+Hello, World!
+Completed!</pre><div id="console-tests" role="tabpanel" aria-labelledby="tab-tests" hidden><p>✓ Task 1 output <span>passed</span></p><p>✓ Timer output <span>passed</span></p><p>✓ Delayed hello <span>passed</span></p><p>✓ Task 1 timing <span>passed</span></p></div><pre id="console-terminal" role="tabpanel" aria-labelledby="tab-terminal" hidden>Trio is installed.
+/usercode $</pre><span class="run-meta" id="run-meta" aria-live="polite">Synthetic run · 2,598 ms · E10–E12</span></div>
+        </div>
+      </div>
+      <div class="ide-foot"><span>Homework 1 · Spring study environment</span><span>1 question · 1 run · 4 tests passed</span></div>
+    </div>
+    <p class="caption">One synthetic excerpt. The code, question and run continue through the views below.</p>
+  </div>
+</section>
+
+<section class="section manual wrap" id="how" aria-labelledby="how-title">
+  <div class="section-heading"><div><p class="eyebrow">02 / HOW IT WORKS</p><h2 id="how-title">Four views.<br>One chain of evidence.</h2></div><p>Start with what happened.<br>Then ask what it might tell us.</p></div>
+  <div class="plates" id="plates"></div>
+  <div class="manual-caption"><span class="mono">S01 · HOMEWORK 1</span><p>The same session passes through each view. A behavior label is an interpretation; it is not a measurement of understanding.</p></div>
+</section>
+
+<section class="trace-story section" id="telemetry" aria-labelledby="telemetry-title">
+  <div id="behaviors" class="behavior-anchor" aria-hidden="true"></div>
+  <div class="trace-stage">
+    <div class="trace-heading telemetry-heading"><p class="eyebrow">03 / TELEMETRY</p><h2 id="telemetry-title">A session,<br>one event at a time.</h2><p>Questions, edits and runs leave a trace.<br>Here are twelve events from the same synthetic session.</p><span class="source-chip" data-anchor="telemetry">S01 · 00:00—00:49</span><div class="layer-diagram" id="layer-diagram" aria-hidden="true"></div></div>
+    <div class="trace-heading behavior-heading"><p class="eyebrow">04 / BEHAVIORS</p><h2>From events to patterns of work.</h2><p>TutorTrace’s five behavior categories provide a way to read the sequence.</p></div>
+    <div class="trace-surface" id="trace-surface">
+      <div class="thread" id="thread"><div class="thread-top"><span>COSMO / SESSION S01</span><span data-anchor="behaviors" class="thread-mark"></span></div><div class="thread-message"><span class="mono">00:19.793 · E05</span><p>What does a Trio nursery wait for?</p></div><div class="thread-message response"><span class="mono">00:22.262 · E06</span><p>It waits for its child tasks to finish or be cancelled.</p></div><div class="thread-next"><span class="mono">NEXT IN THIS SESSION</span><p>Edit the code.<br>Run it. Check the tests.</p><div class="event-link">E08 → E10 → E12</div></div><p class="thread-foot">The thread is part of the trace.<br>The event IDs stay the same.</p></div>
+      <div class="board-lanes" id="board-lanes" aria-hidden="true"></div>
+      <div class="event-layer" id="event-layer" role="list" aria-label="The same twelve events, grouped as you scroll"></div>
+      <div class="board-note">Illustrative grouping. “Thinking” is inferred from interaction, not directly observed. <span>No debugging episode is evidenced in this excerpt.</span></div>
+    </div>
+    <div class="trace-footer"><span class="mono">12 EVENTS · SAME IDS · SAME ORDER WITHIN EACH GROUP</span><span id="trace-status">Recorded events</span></div>
+  </div>
+</section>
+
+<section class="signal-story section" id="signal" aria-labelledby="signal-title">
+  <div class="signal-stage wrap">
+    <div class="section-heading"><div><p class="eyebrow">05 / SIGNAL</p><h2 id="signal-title">Where should<br>we look more closely?</h2></div><div><p>A pattern can suggest a follow-up.<br>It still needs to be checked against a later task without AI.</p><p class="illustrative">Illustrative. No study results are shown here.</p></div></div>
+    <div class="signal-field" id="signal-field" role="img" aria-label="Illustrative session marks gathering into two columns. This is not a study result or a measured distribution.">
+      <div class="signal-lanes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="sequence" id="sequence"><span>S01</span><div id="sequence-pieces"></div><small>question → edit → run → check</small></div>
+      <div id="dots" aria-hidden="true"></div>
+      <div class="signal-label left"><b>Kept working on their own</b><span>Trying things between questions</span></div><div class="signal-label right"><b>Worth a closer look</b><span>A prompt for a human check</span></div>
+      <span class="signal-origin" data-anchor="signal"></span><span class="tracked-label">S01 · this session</span>
+      <span class="schematic">Schematic marks · no cohort sizes or thresholds</span>
+    </div>
+    <p class="signal-caveat">Passing these tests does not establish understanding. The next step is a check the student can explain.</p>
+  </div>
+</section>
+
+<section class="applications wrap section" id="applications" aria-labelledby="apps-title">
+  <div class="section-heading"><div><p class="eyebrow">06 / APPLICATIONS</p><h2 id="apps-title">A first look.<br>Then a human check.</h2></div><p>Use the trace to choose a useful question.<br>Let people decide what happens next.</p></div>
+  <div class="applications-grid">
+    <article class="application oral"><div class="app-number">01 / ORAL CHECK <span data-anchor="applications"></span></div><h3>Ask about this code.</h3><p>“What happens to <code>timer</code> if <code>delayed_hello</code> raises an error inside the nursery?”</p><div class="app-evidence"><span class="mono">S01 / E08</span><code>nursery.start_soon(timer)</code></div><small>A possible follow-up question, not an automated grade.</small></article>
+    <article class="application"><div class="app-number">02 / INSTRUCTOR VIEW</div><h3>Follow the evidence.</h3><p>See the question, the next edit and the run together before drawing a conclusion.</p><div class="mini-timeline"><span>E05 <b>Question</b></span><span>E08 <b>Edit</b></span><span>E12 <b>Check</b></span></div><small>Every summary should lead back to its source events.</small></article>
+    <article class="application"><div class="app-number">03 / STUDENT VIEW</div><h3>Reflect on the process.</h3><p>“You asked about nurseries, changed the code, then ran four passing tests. Can you explain why it works?”</p><div class="student-facts"><span><b>1</b> question</span><span><b>1</b> run</span><span><b>4</b> tests passed</span></div><small>Counts describe this excerpt. They are not learning scores.</small></article>
+  </div>
+  <footer><span>David Barron · Research motion study</span><a href="#interface">Back to the session ↑</a><span>Synthetic content · Phase A2</span></footer>
+</section>
+</main>
+<noscript><p class="noscript">This motion study needs JavaScript for the event diagrams. The task, explanation and applications remain readable above.</p></noscript>
+</body></html>
