@@ -18,7 +18,7 @@ const LINKS = [
 // or grey context text. White = yours and interactive; grey = where it happened, not a link.
 const WORK = [
   { date: "Now", now: true, parts: ["PhD in CS", { text: "Virginia Tech", muted: true }] },
-  { date: "Aug '26 – Dec '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { text: "Surplus incubator", muted: true }] },
+  { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { text: "Surplus incubator", muted: true }] },
   { date: "Jul '26", parts: [{ work: "tutortrace", text: "TutorTrace" }, { text: "UIST '26", muted: true }] },
   { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI '26", muted: true }] },
   { date: "Jan '26", parts: ["Started PhD in CS", { text: "Virginia Tech", muted: true }] },
