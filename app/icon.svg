@@ -1,16 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
   <defs>
-    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
-      <stop stop-color="#1b2f63"/>
-      <stop offset="1" stop-color="#739ce2"/>
+    <linearGradient id="sky" x1=".65" y1="0" x2=".31" y2="1">
+      <stop stop-color="#68c6ff"/>
+      <stop offset=".98" stop-color="#3665ec"/>
     </linearGradient>
-    <clipPath id="tile">
-      <rect width="16" height="16" rx="3.6"/>
-    </clipPath>
   </defs>
-  <g clip-path="url(#tile)">
-    <rect width="16" height="16" fill="url(#sky)"/>
-    <path fill="#c4dafa" d="M0 10A4.7 4.7 0 0 1 7.1 11.2L10 16H0Z"/>
-    <path fill="#fffdf5" d="M-1 14.9A3.65 3.65 0 0 1 3.45 12A3.2 3.2 0 0 1 6.9 9.88A4.48 4.48 0 0 1 15.66 9.57L17 9.5V17H-1Z"/>
-  </g>
+  <path fill="url(#sky)" d="M1.15 8.93a3.67 3.67 0 0 1 3.33-3.06A4.39 4.39 0 0 1 13.1 6.58A3.44 3.44 0 0 1 12.35 13.38H5.28a.75.75 0 1 1 0-1.5H7.9a.74.74 0 1 0 0-1.48H.88a.735.735 0 0 1 0-1.47Z"/>
+  <rect x=".96" y="11.88" width="2.26" height="1.5" rx=".75" fill="#4c79f2"/>
 </svg>
