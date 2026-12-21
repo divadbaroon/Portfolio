@@ -6,7 +6,6 @@ import { STARS } from "./stars";
 import { PREVIEWS, displayUrl } from "./previews";
 
 const LINKS = [
-  { k: "cv", href: "/david_barron_resume.pdf", label: "CV" },
   { k: "linkedin", href: "https://www.linkedin.com/in/david-barron-8248a11aa/", label: "LinkedIn" },
   // { k: "scholar", href: "TODO: profile URL", label: "Google Scholar" }, — add back once the profile exists
   { k: "github", href: "https://github.com/divadbaroon", label: "GitHub" },
