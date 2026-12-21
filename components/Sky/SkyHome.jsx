@@ -16,7 +16,7 @@ const LINKS = [
 // Each row: date, then parts. A part is plain text, a "work" link (underlined), a "sub" link (quiet),
 // or grey context text. White = yours and interactive; grey = where it happened, not a link.
 const WORK = [
-  { date: "Now", now: true, parts: ["PhD in CS", { sub: "prime", text: "PRIME Lab" }, { text: ", Virginia Tech", muted: true }] },
+  { date: "Now", now: true, parts: ["PhD student", { sub: "prime", text: "PRIME Lab" }] },
   { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { sub: "surplus", text: "Surplus incubator" }] },
   { date: "Jul '26", parts: [{ work: "tutortrace", text: "TutorTrace" }, { text: "UIST '26", muted: true }] },
   { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI '26", muted: true }] },
