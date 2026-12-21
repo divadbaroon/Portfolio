@@ -18,12 +18,12 @@ const LINKS = [
 // or grey context text. White = yours and interactive; grey = where it happened, not a link.
 const WORK = [
   { date: "Now", now: true, parts: ["PhD in CS", { text: "Virginia Tech", muted: true }] },
-  { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { text: "Surplus incubator", muted: true }] },
+  { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { sub: "surplus", text: "Surplus incubator" }] },
   { date: "Jul '26", parts: [{ work: "tutortrace", text: "TutorTrace" }, { text: "UIST '26", muted: true }] },
   { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI '26", muted: true }] },
   { date: "Jan '26", parts: ["Started PhD in CS", { text: "Virginia Tech", muted: true }] },
   { date: "Jan '25", parts: ["Started MS in CS", { text: "Virginia Tech", muted: true }] },
-  { date: "Oct '24", parts: ["Research intern", { text: "PRIME Lab", muted: true }] },
+  { date: "Oct '24", parts: ["Research intern", { sub: "prime", text: "PRIME Lab" }] },
 ];
 
 const KEYS = Object.keys(PREVIEWS);
@@ -179,6 +179,19 @@ export default function SkyHome() {
                           <span key={j}>
                             {sep}
                             <span className="ctx">{p.text}</span>
+                          </span>
+                        );
+                      // A quiet "sub" link with no preview image stays grey like context text and
+                      // only underlines on hover; it opens its page in a new tab, no preview card.
+                      if (p.sub && !PREVIEWS[k].img)
+                        return (
+                          <span key={j}>
+                            {sep}
+                            <span className="ctx">
+                              <a href={PREVIEWS[k].url} {...newTab(PREVIEWS[k].url)} className="sub">
+                                {p.text}
+                              </a>
+                            </span>
                           </span>
                         );
                       return (
