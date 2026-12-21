@@ -24,4 +24,4 @@ export const PREVIEWS = {
 };
 
 export const displayUrl = (u) =>
-  (u && u.startsWith("/") ? "davidbarron.dev" + u : u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/^mailto:/, "").replace(/\/$/, "");
+  (u && u.startsWith("/") ? "davidbarron.me" + u : u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/^mailto:/, "").replace(/\/$/, "");
