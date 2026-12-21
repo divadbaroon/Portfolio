@@ -16,7 +16,7 @@ const LINKS = [
 // Each row: date, then parts. A part is plain text, a "work" link (underlined), a "sub" link (quiet),
 // or grey context text. White = yours and interactive; grey = where it happened, not a link.
 const WORK = [
-  { date: "Now", now: true, parts: ["PhD in CS", { text: "Virginia Tech", muted: true }] },
+  { date: "Now", now: true, parts: ["PhD in CS", { sub: "prime", text: "PRIME Lab" }, { text: ", Virginia Tech", muted: true }] },
   { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { sub: "surplus", text: "Surplus incubator" }] },
   { date: "Jul '26", parts: [{ work: "tutortrace", text: "TutorTrace" }, { text: "UIST '26", muted: true }] },
   { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI '26", muted: true }] },
@@ -170,7 +170,9 @@ export default function SkyHome() {
                   <span className={row.now ? "sky-date now" : "sky-date"}>{row.date}</span>
                   <span>
                     {row.parts.map((p, j) => {
-                      const sep = j ? " " : "";
+                      // parts are joined by a space, except before punctuation (", Virginia Tech")
+                      const txt = typeof p === "string" ? p : p.text;
+                      const sep = j && !/^[,.;]/.test(txt) ? " " : "";
                       if (typeof p === "string") return sep + p;
                       const k = p.work || p.sub;
                       if (!k)
