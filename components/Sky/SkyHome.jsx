@@ -180,14 +180,19 @@ export default function SkyHome() {
                             <span className="ctx">{p.text}</span>
                           </span>
                         );
-                      // A quiet "sub" link with no preview image stays grey like context text and
-                      // only underlines on hover; it opens its page in a new tab, no preview card.
-                      if (p.sub && !PREVIEWS[k].img)
+                      // A quiet "sub" link stays grey like context text and only underlines on hover;
+                      // it still shows its preview card (if it has an image) and opens in a new tab.
+                      if (p.sub)
                         return (
                           <span key={j}>
                             {sep}
                             <span className="ctx">
-                              <a href={PREVIEWS[k].url} {...newTab(PREVIEWS[k].url)} className="sub">
+                              <a
+                                href={PREVIEWS[k].url}
+                                {...newTab(PREVIEWS[k].url)}
+                                className="sub"
+                                {...(PREVIEWS[k].img ? pv(k) : {})}
+                              >
                                 {p.text}
                               </a>
                             </span>

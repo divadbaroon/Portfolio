@@ -18,9 +18,9 @@ export const PREVIEWS = {
     video: "youtube",
     live: "https://www.youtube-nocookie.com/embed/KBjp7t9403c?start=318&autoplay=1&rel=0",
   },
-  // quiet links: no preview card, just open the page
-  prime: { url: "https://chensivan.github.io" },
-  surplus: { url: "https://surplus.dev" },
+  // quiet links: grey text, but still show a screenshot of the site on hover
+  prime: { url: "https://chensivan.github.io", img: "/previews/prime.jpg" },
+  surplus: { url: "https://surplus.dev", img: "/previews/surplus.jpg" },
 };
 
 export const displayUrl = (u) =>
