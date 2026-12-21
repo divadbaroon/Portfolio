@@ -19,7 +19,7 @@ const WORK = [
   { date: "Now", now: true, parts: ["PhD student", { sub: "prime", text: "PRIME Lab" }] },
   { date: "Aug '26", parts: ["Cofounded", { work: "mathetic", text: "Mathetic" }, { sub: "surplus", text: "Surplus incubator" }] },
   { date: "Jul '26", parts: [{ work: "tutortrace", text: "TutorTrace" }, { text: "UIST '26", muted: true }] },
-  { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI '26", muted: true }] },
+  { date: "Jul '26", parts: [{ work: "illusion", text: "The Illusion of Learning" }, { text: "FutureHCI\u00a0'26 · 2nd\u00a0Best\u00a0Paper", muted: true }] },
   { date: "Jan '26", parts: ["Started PhD in CS", { text: "Virginia Tech", muted: true }] },
   { date: "Jan '25", parts: ["Started MS in CS", { text: "Virginia Tech", muted: true }] },
   { date: "Oct '24", parts: ["Research intern", { sub: "prime", text: "PRIME Lab" }] },
