@@ -1,35 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #kindred { display: none; }
+      #honey { display: inline; }
+    }
+  </style>
   <defs>
-    <clipPath id="skies-window"><circle cx="8" cy="8" r="7.78"/></clipPath>
-    <linearGradient id="skies-vault" x1=".5" y1="0" x2=".5" y2="1">
-      <stop stop-color="#1b2f63"/>
-      <stop offset=".38" stop-color="#385da9"/>
-      <stop offset=".7" stop-color="#86b2ef"/>
-      <stop offset="1" stop-color="#dfedff"/>
-    </linearGradient>
-    <linearGradient id="skies-mist" gradientUnits="userSpaceOnUse" x1="8" y1="7.6" x2="8" y2="14.3">
-      <stop stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#c1d5f5"/>
-    </linearGradient>
-    <linearGradient id="skies-front" gradientUnits="userSpaceOnUse" x1="5" y1="10.5" x2="6" y2="16">
-      <stop stop-color="#fffefa"/>
-      <stop offset="1" stop-color="#e3efff"/>
-    </linearGradient>
-    <radialGradient id="skies-glass" cx=".5" cy=".405" r=".58">
-      <stop offset=".77" stop-color="#2852aa" stop-opacity="0"/>
-      <stop offset=".94" stop-color="#2852aa" stop-opacity=".15"/>
-      <stop offset="1" stop-color="#2852aa" stop-opacity=".36"/>
-    </radialGradient>
+    <clipPath id="disc"><circle cx="8" cy="8" r="7.82"/></clipPath>
   </defs>
-  <g clip-path="url(#skies-window)">
-    <rect width="16" height="16" fill="url(#skies-vault)"/>
-    <g fill="#f7fbff">
-      <circle cx="5.23" cy="4.42" r=".64"/>
-      <circle cx="10.14" cy="2.58" r=".39" opacity=".87"/>
-      <circle cx="8.28" cy="6.44" r=".36" opacity=".74"/>
+  <g clip-path="url(#disc)">
+    <g id="kindred">
+      <rect width="16" height="16" fill="#425fd0"/>
+      <path fill="#fff1c9" transform="translate(3.08 0)" d="M1.34 16.42Q1.3 12.27 3.96 9.85 2.15 9.4 1.99 7.01L1.72 5.14Q1.62 4.5 2.18 4.84L4.09 5.92Q4.9 5.67 5.55 5.68L7.1 3.92Q7.51 3.48 7.57 4.13L7.73 6.34C8.39 8.14 7.75 9.4 6.44 9.94Q8.69 12.26 8.83 16.18Z"/>
     </g>
-    <path fill="url(#skies-mist)" d="M3.55 16Q3.22 12.47 7.5 11.76 8.18 9.46 10.56 9.73C11.29 7.22 14.19 6.54 16.9 8.07V16Z"/>
-    <path fill="url(#skies-front)" d="M-.7 10.37C.56 9.21 3.51 9.47 4.33 11.57 6.35 10.9 8.65 11.66 9.46 13.33 11.6 12.63 14.27 13.77 14.4 16.7H-.7Z"/>
-    <rect width="16" height="16" fill="url(#skies-glass)"/>
+    <g id="honey" display="none">
+      <rect width="16" height="16" fill="#ffd57b"/>
+      <path fill="#192343" transform="translate(1.14 0)" d="M3.11 16.18Q2.84 12.52 5.44 10.05C3.63 9.22 3.01 7.82 3.78 5.85L4.15 3.43Q4.26 2.72 4.7 3.28L6.36 5.14Q7.33 5.21 8.11 5.57L10.56 4.43Q11.19 4.14 11.01 4.88L10.35 7.64Q10.04 9.88 7.86 10.48C9.34 11.99 10.11 13.79 9.61 16.27Z"/>
+    </g>
   </g>
 </svg>
