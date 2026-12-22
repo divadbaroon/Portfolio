@@ -1,9 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
   <defs>
-    <linearGradient id="ink" x1=".7" y1=".03" x2=".35" y2="1">
-      <stop stop-color="#7fd7ff"/>
-      <stop offset="1" stop-color="#4172fa"/>
+    <clipPath id="skies-window"><circle cx="8" cy="8" r="7.78"/></clipPath>
+    <linearGradient id="skies-vault" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#1b2f63"/>
+      <stop offset=".38" stop-color="#385da9"/>
+      <stop offset=".7" stop-color="#86b2ef"/>
+      <stop offset="1" stop-color="#dfedff"/>
     </linearGradient>
+    <linearGradient id="skies-mist" gradientUnits="userSpaceOnUse" x1="8" y1="7.6" x2="8" y2="14.3">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c1d5f5"/>
+    </linearGradient>
+    <linearGradient id="skies-front" gradientUnits="userSpaceOnUse" x1="5" y1="10.5" x2="6" y2="16">
+      <stop stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#e3efff"/>
+    </linearGradient>
+    <radialGradient id="skies-glass" cx=".5" cy=".405" r=".58">
+      <stop offset=".77" stop-color="#2852aa" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#2852aa" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#2852aa" stop-opacity=".36"/>
+    </radialGradient>
   </defs>
-  <path fill="url(#ink)" fill-rule="evenodd" d="M9.12 5.89C10.65 2.48 11.78.56 13.25.54C14.79.51 14.54 2.13 13.82 3.54C12.62 5.89 10.71 9.52 10.71 11.31C10.71 12.93 12.12 12.4 14.73 9.78C15.39 9.13 16.04 9.64 15.54 10.5C13.76 13.61 11.65 15.05 9.98 14.92C8.56 14.83 7.81 13.98 7.72 12.51C6.46 14.02 4.8 15 3.44 15C1.56 15 .38 13.61.6 11.48C.96 8.05 4.01 4.91 6.82 4.91C7.79 4.91 8.59 5.27 9.12 5.89ZM7.82 7.76C7.13 7.02 5.91 7.23 4.67 8.6C3.57 9.82 2.9 11.96 4.11 12.18C5.25 12.39 7.13 10.18 7.82 7.76Z"/>
+  <g clip-path="url(#skies-window)">
+    <rect width="16" height="16" fill="url(#skies-vault)"/>
+    <g fill="#f7fbff">
+      <circle cx="5.23" cy="4.42" r=".64"/>
+      <circle cx="10.14" cy="2.58" r=".39" opacity=".87"/>
+      <circle cx="8.28" cy="6.44" r=".36" opacity=".74"/>
+    </g>
+    <path fill="url(#skies-mist)" d="M3.55 16Q3.22 12.47 7.5 11.76 8.18 9.46 10.56 9.73C11.29 7.22 14.19 6.54 16.9 8.07V16Z"/>
+    <path fill="url(#skies-front)" d="M-.7 10.37C.56 9.21 3.51 9.47 4.33 11.57 6.35 10.9 8.65 11.66 9.46 13.33 11.6 12.63 14.27 13.77 14.4 16.7H-.7Z"/>
+    <rect width="16" height="16" fill="url(#skies-glass)"/>
+  </g>
 </svg>
